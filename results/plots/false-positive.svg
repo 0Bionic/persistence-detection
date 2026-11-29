@@ -15,8 +15,20 @@
 <text x="70" y="64.0" text-anchor="end" font-size="11">2.00</text>
 <line class="axis" x1="80" x2="80" y1="60" y2="430"/>
 <line class="axis" x1="80" x2="970" y1="430" y2="430"/>
-<rect class="bar" x="222.4" y="60.0" width="605.2" height="370.0"/>
+<rect class="bar" x="108.5" y="60.0" width="121.0" height="370.0"/>
+<text x="169.0" y="54.0" text-anchor="middle" font-size="11">2.00</text>
+<text x="169.0" y="448.0" text-anchor="end" transform="rotate(-45 169.0 448.0)" font-size="11">auditd / shell_rc</text>
+<rect class="bar" x="286.5" y="60.0" width="121.0" height="370.0"/>
+<text x="347.0" y="54.0" text-anchor="middle" font-size="11">2.00</text>
+<text x="347.0" y="448.0" text-anchor="end" transform="rotate(-45 347.0 448.0)" font-size="11">baseline_diff / cron</text>
+<rect class="bar" x="464.5" y="60.0" width="121.0" height="370.0"/>
 <text x="525.0" y="54.0" text-anchor="middle" font-size="11">2.00</text>
-<text x="525.0" y="448.0" text-anchor="end" transform="rotate(-45 525.0 448.0)" font-size="11">inotify / shell_rc</text>
-<text class="note" x="80" y="548">5 row(s) with missing values excluded; no zero imputation.</text>
+<text x="525.0" y="448.0" text-anchor="end" transform="rotate(-45 525.0 448.0)" font-size="11">baseline_diff / shell_rc</text>
+<rect class="bar" x="642.5" y="60.0" width="121.0" height="370.0"/>
+<text x="703.0" y="54.0" text-anchor="middle" font-size="11">2.00</text>
+<text x="703.0" y="448.0" text-anchor="end" transform="rotate(-45 703.0 448.0)" font-size="11">inotify / cron</text>
+<rect class="bar" x="820.5" y="60.0" width="121.0" height="370.0"/>
+<text x="881.0" y="54.0" text-anchor="middle" font-size="11">2.00</text>
+<text x="881.0" y="448.0" text-anchor="end" transform="rotate(-45 881.0 448.0)" font-size="11">inotify / shell_rc</text>
+<text class="note" x="80" y="548">8 row(s) with missing values excluded; no zero imputation.</text>
 </svg>

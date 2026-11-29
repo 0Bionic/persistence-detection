@@ -104,6 +104,9 @@ class AuditLogProcess:
 CommandRunner = Callable[..., Any]
 
 
+PARENT_DIR_WATCH_TECHNIQUES = frozenset({"cron"})
+
+
 def project_rule_key(technique: str) -> str:
     return f"{PROJECT_RULE_PREFIX}{technique}"
 
@@ -177,6 +180,11 @@ def install_rules(
     }
     installed: list[AuditRule] = []
     for path in desired_paths:
+        # crontab(1) replaces the file via rename, which orphans an inode-based
+        # file watch. Watch the parent directory instead; events are still
+        # filtered to the configured file path when alerts are emitted.
+        if technique in PARENT_DIR_WATCH_TECHNIQUES and entry.path_kind == "file":
+            path = normalize_path(os.path.dirname(path))
         identity = (path, "wa", key)
         if identity in existing:
             continue

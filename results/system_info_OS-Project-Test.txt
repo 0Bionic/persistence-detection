@@ -1,0 +1,9 @@
+recorded_at: 2026-11-29T20:20:33+05:00
+hostname:    OS-Project-Test
+os:          Ubuntu 24.04.4 LTS
+kernel:      7.0.0-44-generic
+arch:        x86_64
+cpus:        2
+ram:         3.8Gi
+disk_free:   13G
+virt:        vmware

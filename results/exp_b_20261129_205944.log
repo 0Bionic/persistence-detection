@@ -1,0 +1,8 @@
+[exp] [B] iteration 0: watching ['cron', 'shell_rc', 'ld_preload'] (9 detector process(es)), settle=15s
+[exp] [B] iteration 0: install_package window closed
+[exp] [B] iteration 0: edit_bashrc window closed
+[exp] [B] iteration 0: add_real_cron window closed
+[exp] note: ssh login did not complete (no passwordless key set up) — window still counted
+[exp] [B] iteration 0: ssh_login window closed
+[exp] [B] iteration 0: 10 alert(s), all classified false_positive
+[exp] done. alerts: results/alerts.jsonl  classifications: results/classifications.jsonl

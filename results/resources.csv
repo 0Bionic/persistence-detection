@@ -1,211 +1,211 @@
 experiment_id,run_id,trial,detector,phase,pid,sample_source,sample_time_epoch_ns,sample_time_utc,sample_status,cpu_percent,cpu_time_jiffies,resident_memory_kb,read_bytes_delta,write_bytes_delta,error
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722937017458909,2026-11-26T19:55:37.017458909Z,ok,,4,22300,,,baseline sample; interval deltas unavailable
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722938018337440,2026-11-26T19:55:38.018337440Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722939019135460,2026-11-26T19:55:39.019135460Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722940020343573,2026-11-26T19:55:40.020343573Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722941020866212,2026-11-26T19:55:41.020866212Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722942021321920,2026-11-26T19:55:42.021321920Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722943021869316,2026-11-26T19:55:43.021869316Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722944022345832,2026-11-26T19:55:44.022345832Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722945022922782,2026-11-26T19:55:45.022922782Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722946023677248,2026-11-26T19:55:46.023677248Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722947024699756,2026-11-26T19:55:47.024699756Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722948025184250,2026-11-26T19:55:48.025184250Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722949025653022,2026-11-26T19:55:49.025653022Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722950026040197,2026-11-26T19:55:50.026040197Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722951026580516,2026-11-26T19:55:51.026580516Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722952027025529,2026-11-26T19:55:52.027025529Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722953027513881,2026-11-26T19:55:53.027513881Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722954028082596,2026-11-26T19:55:54.028082596Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722955028514900,2026-11-26T19:55:55.028514900Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722956028963971,2026-11-26T19:55:56.028963971Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-idle-0d47ee68-31b0-47fb-9138-eee8bdc7983e,0,baseline_diff,idle,19529,proc,1795722957017605575,2026-11-26T19:55:57.017605575Z,ok,0.0,4,22300,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722957343577607,2026-11-26T19:55:57.343577607Z,ok,,4,22244,,,baseline sample; interval deltas unavailable
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722958343940234,2026-11-26T19:55:58.343940234Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722959344446225,2026-11-26T19:55:59.344446225Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722960344953299,2026-11-26T19:56:00.344953299Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722961345604938,2026-11-26T19:56:01.345604938Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722962346090318,2026-11-26T19:56:02.346090318Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722963346886313,2026-11-26T19:56:03.346886313Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722964347837235,2026-11-26T19:56:04.347837235Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722965348379927,2026-11-26T19:56:05.348379927Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722966348872573,2026-11-26T19:56:06.348872573Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722967349333862,2026-11-26T19:56:07.349333862Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722968350073730,2026-11-26T19:56:08.350073730Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722969350514998,2026-11-26T19:56:09.350514998Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722970351050760,2026-11-26T19:56:10.351050760Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722971351765515,2026-11-26T19:56:11.351765515Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722972352317978,2026-11-26T19:56:12.352317978Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722973352714242,2026-11-26T19:56:13.352714242Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722974353129675,2026-11-26T19:56:14.353129675Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722975353681447,2026-11-26T19:56:15.353681447Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722976354180771,2026-11-26T19:56:16.354180771Z,ok,0.0,4,22244,0,0,
-C,C-baseline_diff-active-c995b4a1-19d4-474a-9b97-bc66c0f1d7d3,0,baseline_diff,active,19553,proc,1795722977343943274,2026-11-26T19:56:17.343943274Z,ok,0.0,4,22244,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722978490092903,2026-11-26T19:56:18.490092903Z,ok,,3,19120,,,baseline sample; interval deltas unavailable
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722978490092903,2026-11-26T19:56:18.490092903Z,ok,,0,1984,,,baseline sample; interval deltas unavailable
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722979490849643,2026-11-26T19:56:19.490849643Z,ok,0.0,3,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722979490849643,2026-11-26T19:56:19.490849643Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722980491329094,2026-11-26T19:56:20.491329094Z,ok,0.9995211673936202,4,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722980491329094,2026-11-26T19:56:20.491329094Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722981491961169,2026-11-26T19:56:21.491961169Z,ok,0.0,4,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722981491961169,2026-11-26T19:56:21.491961169Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722982492515180,2026-11-26T19:56:22.492515180Z,ok,0.0,4,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722982492515180,2026-11-26T19:56:22.492515180Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722983493134520,2026-11-26T19:56:23.493134520Z,ok,0.0,4,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722983493134520,2026-11-26T19:56:23.493134520Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722984493702077,2026-11-26T19:56:24.493702077Z,ok,0.0,4,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722984493702077,2026-11-26T19:56:24.493702077Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722985494236497,2026-11-26T19:56:25.494236497Z,ok,0.999466740517334,5,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722985494236497,2026-11-26T19:56:25.494236497Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722986494866065,2026-11-26T19:56:26.494866065Z,ok,0.0,5,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722986494866065,2026-11-26T19:56:26.494866065Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722987495540322,2026-11-26T19:56:27.495540322Z,ok,0.0,5,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722987495540322,2026-11-26T19:56:27.495540322Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722988496780557,2026-11-26T19:56:28.496780557Z,ok,0.0,5,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722988496780557,2026-11-26T19:56:28.496780557Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722989497700656,2026-11-26T19:56:29.497700656Z,ok,0.9990801329352625,6,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722989497700656,2026-11-26T19:56:29.497700656Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722990498719445,2026-11-26T19:56:30.498719445Z,ok,0.0,6,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722990498719445,2026-11-26T19:56:30.498719445Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722991499740279,2026-11-26T19:56:31.499740279Z,ok,0.0,6,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722991499740279,2026-11-26T19:56:31.499740279Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722992500412102,2026-11-26T19:56:32.500412102Z,ok,0.9993281516830361,7,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722992500412102,2026-11-26T19:56:32.500412102Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722993502420354,2026-11-26T19:56:33.502420354Z,ok,0.0,7,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722993502420354,2026-11-26T19:56:33.502420354Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722994503008526,2026-11-26T19:56:34.503008526Z,ok,0.0,7,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722994503008526,2026-11-26T19:56:34.503008526Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722995503836027,2026-11-26T19:56:35.503836027Z,ok,0.0,7,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722995503836027,2026-11-26T19:56:35.503836027Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722996504416917,2026-11-26T19:56:36.504416917Z,ok,0.0,7,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722996504416917,2026-11-26T19:56:36.504416917Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722997505037327,2026-11-26T19:56:37.505037327Z,ok,0.0,7,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722997505037327,2026-11-26T19:56:37.505037327Z,ok,0.0,0,1984,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19972,proc,1795722998490230696,2026-11-26T19:56:38.490230696Z,ok,1.0150301121804843,8,19120,0,0,
-C,C-inotify-idle-d610ca65-5d2f-4079-8a8a-4390afd9d78b,0,inotify,idle,19973,proc,1795722998490230696,2026-11-26T19:56:38.490230696Z,ok,0.0,0,1984,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795722998797693784,2026-11-26T19:56:38.797693784Z,ok,,4,19180,,,baseline sample; interval deltas unavailable
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795722998797693784,2026-11-26T19:56:38.797693784Z,ok,,0,1992,,,baseline sample; interval deltas unavailable
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795722999799295131,2026-11-26T19:56:39.799295131Z,ok,0.0,4,19316,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795722999799295131,2026-11-26T19:56:39.799295131Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723000799979661,2026-11-26T19:56:40.799979661Z,ok,0.0,4,19316,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723000799979661,2026-11-26T19:56:40.799979661Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723001800617882,2026-11-26T19:56:41.800617882Z,ok,0.999361839509891,5,19324,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723001800617882,2026-11-26T19:56:41.800617882Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723002801348758,2026-11-26T19:56:42.801348758Z,ok,0.0,5,19332,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723002801348758,2026-11-26T19:56:42.801348758Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723003803017087,2026-11-26T19:56:43.803017087Z,ok,0.0,5,19336,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723003803017087,2026-11-26T19:56:43.803017087Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723004803885596,2026-11-26T19:56:44.803885596Z,ok,0.9991326130138266,6,19336,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723004803885596,2026-11-26T19:56:44.803885596Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723005804692674,2026-11-26T19:56:45.804692674Z,ok,0.0,6,19336,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723005804692674,2026-11-26T19:56:45.804692674Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723006805252045,2026-11-26T19:56:46.805252045Z,ok,0.0,6,19344,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723006805252045,2026-11-26T19:56:46.805252045Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723007805855508,2026-11-26T19:56:47.805855508Z,ok,0.9993975032211364,7,19344,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723007805855508,2026-11-26T19:56:47.805855508Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723008806551071,2026-11-26T19:56:48.806551071Z,ok,0.0,7,19348,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723008806551071,2026-11-26T19:56:48.806551071Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723009812164867,2026-11-26T19:56:49.812164867Z,ok,0.0,7,19348,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723009812164867,2026-11-26T19:56:49.812164867Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723010812838231,2026-11-26T19:56:50.812838231Z,ok,0.0,7,19348,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723010812838231,2026-11-26T19:56:50.812838231Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723011813463206,2026-11-26T19:56:51.813463206Z,ok,1.9987508267020215,9,19348,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723011813463206,2026-11-26T19:56:51.813463206Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723012814283777,2026-11-26T19:56:52.814283777Z,ok,0.0,9,19356,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723012814283777,2026-11-26T19:56:52.814283777Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723013815188388,2026-11-26T19:56:53.815188388Z,ok,0.0,9,19356,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723013815188388,2026-11-26T19:56:53.815188388Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723014816137023,2026-11-26T19:56:54.816137023Z,ok,0.9990523788386944,10,19356,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723014816137023,2026-11-26T19:56:54.816137023Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723015816802509,2026-11-26T19:56:55.816802509Z,ok,0.0,10,19356,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723015816802509,2026-11-26T19:56:55.816802509Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723016817848387,2026-11-26T19:56:56.817848387Z,ok,0.0,10,19356,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723016817848387,2026-11-26T19:56:56.817848387Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723017818462547,2026-11-26T19:56:57.818462547Z,ok,0.9993856856155019,11,19364,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723017818462547,2026-11-26T19:56:57.818462547Z,ok,0.0,0,1992,0,0,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19976,proc,1795723018797905003,2026-11-26T19:56:58.797905003Z,ok,0.0,11,19364,0,4096,
-C,C-inotify-active-d78b5642-5007-42f7-8f6d-505456e197de,0,inotify,active,19977,proc,1795723018797905003,2026-11-26T19:56:58.797905003Z,ok,0.0,0,1992,0,0,
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723020158942061,2026-11-26T19:57:00.158942061Z,permission_error,,0,6696,,,permission denied reading /proc/20386/io; baseline sample; interval deltas unavailable
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723020158942061,2026-11-26T19:57:00.158942061Z,permission_error,,0,2296,,,permission denied reading /proc/20388/io; baseline sample; interval deltas unavailable
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723021159815793,2026-11-26T19:57:01.159815793Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723021159815793,2026-11-26T19:57:01.159815793Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723022160392909,2026-11-26T19:57:02.160392909Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723022160392909,2026-11-26T19:57:02.160392909Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723023160990031,2026-11-26T19:57:03.160990031Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723023160990031,2026-11-26T19:57:03.160990031Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723024161720424,2026-11-26T19:57:04.161720424Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723024161720424,2026-11-26T19:57:04.161720424Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723025162355427,2026-11-26T19:57:05.162355427Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723025162355427,2026-11-26T19:57:05.162355427Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723026163847592,2026-11-26T19:57:06.163847592Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723026163847592,2026-11-26T19:57:06.163847592Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723027164401909,2026-11-26T19:57:07.164401909Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723027164401909,2026-11-26T19:57:07.164401909Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723028165575199,2026-11-26T19:57:08.165575199Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723028165575199,2026-11-26T19:57:08.165575199Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723029166382666,2026-11-26T19:57:09.166382666Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723029166382666,2026-11-26T19:57:09.166382666Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723030167989799,2026-11-26T19:57:10.167989799Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723030167989799,2026-11-26T19:57:10.167989799Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723031168775193,2026-11-26T19:57:11.168775193Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723031168775193,2026-11-26T19:57:11.168775193Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723032169412890,2026-11-26T19:57:12.169412890Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723032169412890,2026-11-26T19:57:12.169412890Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723033169989017,2026-11-26T19:57:13.169989017Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723033169989017,2026-11-26T19:57:13.169989017Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723034170705384,2026-11-26T19:57:14.170705384Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723034170705384,2026-11-26T19:57:14.170705384Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723035171331512,2026-11-26T19:57:15.171331512Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723035171331512,2026-11-26T19:57:15.171331512Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723036171866549,2026-11-26T19:57:16.171866549Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723036171866549,2026-11-26T19:57:16.171866549Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723037172501816,2026-11-26T19:57:17.172501816Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723037172501816,2026-11-26T19:57:17.172501816Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723038173127502,2026-11-26T19:57:18.173127502Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723038173127502,2026-11-26T19:57:18.173127502Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723039174475500,2026-11-26T19:57:19.174475500Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723039174475500,2026-11-26T19:57:19.174475500Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20386,proc,1795723040159058554,2026-11-26T19:57:20.159058554Z,permission_error,0.0,0,6696,,,permission denied reading /proc/20386/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-idle-9282d95d-872f-4e8c-bd86-7fa2fe60ab87,0,auditd,idle,20388,proc,1795723040159058554,2026-11-26T19:57:20.159058554Z,permission_error,0.0,0,2296,,,permission denied reading /proc/20388/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723040603515834,2026-11-26T19:57:20.603515834Z,permission_error,,0,6728,,,permission denied reading /proc/20424/io; baseline sample; interval deltas unavailable
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723040603515834,2026-11-26T19:57:20.603515834Z,permission_error,,0,2272,,,permission denied reading /proc/20426/io; baseline sample; interval deltas unavailable
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723041604070616,2026-11-26T19:57:21.604070616Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723041604070616,2026-11-26T19:57:21.604070616Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723042604739350,2026-11-26T19:57:22.604739350Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723042604739350,2026-11-26T19:57:22.604739350Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723043605267447,2026-11-26T19:57:23.605267447Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723043605267447,2026-11-26T19:57:23.605267447Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723044605863923,2026-11-26T19:57:24.605863923Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723044605863923,2026-11-26T19:57:24.605863923Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723045606403499,2026-11-26T19:57:25.606403499Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723045606403499,2026-11-26T19:57:25.606403499Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723046606941664,2026-11-26T19:57:26.606941664Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723046606941664,2026-11-26T19:57:26.606941664Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723047607567362,2026-11-26T19:57:27.607567362Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723047607567362,2026-11-26T19:57:27.607567362Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723048608184330,2026-11-26T19:57:28.608184330Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723048608184330,2026-11-26T19:57:28.608184330Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723049609148278,2026-11-26T19:57:29.609148278Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723049609148278,2026-11-26T19:57:29.609148278Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723050609785965,2026-11-26T19:57:30.609785965Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723050609785965,2026-11-26T19:57:30.609785965Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723051610368321,2026-11-26T19:57:31.610368321Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723051610368321,2026-11-26T19:57:31.610368321Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723052610854010,2026-11-26T19:57:32.610854010Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723052610854010,2026-11-26T19:57:32.610854010Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723053611522273,2026-11-26T19:57:33.611522273Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723053611522273,2026-11-26T19:57:33.611522273Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723054612245610,2026-11-26T19:57:34.612245610Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723054612245610,2026-11-26T19:57:34.612245610Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723055612949117,2026-11-26T19:57:35.612949117Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723055612949117,2026-11-26T19:57:35.612949117Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723056614072656,2026-11-26T19:57:36.614072656Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723056614072656,2026-11-26T19:57:36.614072656Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723057614944566,2026-11-26T19:57:37.614944566Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723057614944566,2026-11-26T19:57:37.614944566Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723058615929723,2026-11-26T19:57:38.615929723Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723058615929723,2026-11-26T19:57:38.615929723Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723059616759146,2026-11-26T19:57:39.616759146Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723059616759146,2026-11-26T19:57:39.616759146Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20424,proc,1795723060603722994,2026-11-26T19:57:40.603722994Z,permission_error,0.0,0,6728,,,permission denied reading /proc/20424/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
-C,C-auditd-active-5b361071-d5d4-461c-b56d-4bc76bb4e900,0,auditd,active,20426,proc,1795723060603722994,2026-11-26T19:57:40.603722994Z,permission_error,0.0,0,2272,,,permission denied reading /proc/20426/io; read_bytes unavailable; delta omitted; write_bytes unavailable; delta omitted
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968511624977305,2026-11-29T16:08:31.624977305Z,ok,,3,20192,,,baseline sample; interval deltas unavailable
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968512625377793,2026-11-29T16:08:32.625377793Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968513625839333,2026-11-29T16:08:33.625839333Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968514626404572,2026-11-29T16:08:34.626404572Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968515626862697,2026-11-29T16:08:35.626862697Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968516627376895,2026-11-29T16:08:36.627376895Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968517627863291,2026-11-29T16:08:37.627863291Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968518628393560,2026-11-29T16:08:38.628393560Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968519629512960,2026-11-29T16:08:39.629512960Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968520629962884,2026-11-29T16:08:40.629962884Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968521630419504,2026-11-29T16:08:41.630419504Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968522630846819,2026-11-29T16:08:42.630846819Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968523631324282,2026-11-29T16:08:43.631324282Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968524631918400,2026-11-29T16:08:44.631918400Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968525632721916,2026-11-29T16:08:45.632721916Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968526633131225,2026-11-29T16:08:46.633131225Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968527633608675,2026-11-29T16:08:47.633608675Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968528634094534,2026-11-29T16:08:48.634094534Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968529634560151,2026-11-29T16:08:49.634560151Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968530634980121,2026-11-29T16:08:50.634980121Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-idle-8dd46f7a-a1df-460e-9d43-2cfe48522b4b,0,baseline_diff,idle,4420,proc,1795968531625187903,2026-11-29T16:08:51.625187903Z,ok,0.0,3,20192,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968531918094979,2026-11-29T16:08:51.918094979Z,ok,,4,20196,,,baseline sample; interval deltas unavailable
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968532918420064,2026-11-29T16:08:52.918420064Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968533919260572,2026-11-29T16:08:53.919260572Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968534919810305,2026-11-29T16:08:54.919810305Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968535920344744,2026-11-29T16:08:55.920344744Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968536920847355,2026-11-29T16:08:56.920847355Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968537921735758,2026-11-29T16:08:57.921735758Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968538923017441,2026-11-29T16:08:58.923017441Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968539923508620,2026-11-29T16:08:59.923508620Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968540924160924,2026-11-29T16:09:00.924160924Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968541924574068,2026-11-29T16:09:01.924574068Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968542925151606,2026-11-29T16:09:02.925151606Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968543926055270,2026-11-29T16:09:03.926055270Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968544926694864,2026-11-29T16:09:04.926694864Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968545927546326,2026-11-29T16:09:05.927546326Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968546927997517,2026-11-29T16:09:06.927997517Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968547928389123,2026-11-29T16:09:07.928389123Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968548928898563,2026-11-29T16:09:08.928898563Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968549929793568,2026-11-29T16:09:09.929793568Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968550930519034,2026-11-29T16:09:10.930519034Z,ok,0.0,4,20196,0,0,
+C,C-baseline_diff-active-00b68256-353a-47b1-bbf6-39ce33a27d65,0,baseline_diff,active,4425,proc,1795968551918246419,2026-11-29T16:09:11.918246419Z,ok,0.0,4,20196,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968552827966389,2026-11-29T16:09:12.827966389Z,ok,,4,17028,,,baseline sample; interval deltas unavailable
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968552827966389,2026-11-29T16:09:12.827966389Z,ok,,0,1576,,,baseline sample; interval deltas unavailable
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968553828653064,2026-11-29T16:09:13.828653064Z,ok,0.0,4,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968553828653064,2026-11-29T16:09:13.828653064Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968554829377332,2026-11-29T16:09:14.829377332Z,ok,0.0,4,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968554829377332,2026-11-29T16:09:14.829377332Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968555831088278,2026-11-29T16:09:15.831088278Z,ok,0.0,4,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968555831088278,2026-11-29T16:09:15.831088278Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968556832801020,2026-11-29T16:09:16.832801020Z,ok,0.0,4,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968556832801020,2026-11-29T16:09:16.832801020Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968557833686163,2026-11-29T16:09:17.833686163Z,ok,0.0,4,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968557833686163,2026-11-29T16:09:17.833686163Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968558835279355,2026-11-29T16:09:18.835279355Z,ok,0.9984106889304728,5,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968558835279355,2026-11-29T16:09:18.835279355Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968559835882278,2026-11-29T16:09:19.835882278Z,ok,0.0,5,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968559835882278,2026-11-29T16:09:19.835882278Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968560836558155,2026-11-29T16:09:20.836558155Z,ok,0.0,5,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968560836558155,2026-11-29T16:09:20.836558155Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968561837106525,2026-11-29T16:09:21.837106525Z,ok,0.0,5,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968561837106525,2026-11-29T16:09:21.837106525Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968562837657592,2026-11-29T16:09:22.837657592Z,ok,0.0,5,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968562837657592,2026-11-29T16:09:22.837657592Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968563838373893,2026-11-29T16:09:23.838373893Z,ok,0.0,5,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968563838373893,2026-11-29T16:09:23.838373893Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968564840249029,2026-11-29T16:09:24.840249029Z,ok,0.0,5,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968564840249029,2026-11-29T16:09:24.840249029Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968565840783173,2026-11-29T16:09:25.840783173Z,ok,0.9994654189298312,6,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968565840783173,2026-11-29T16:09:25.840783173Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968566841571492,2026-11-29T16:09:26.841571492Z,ok,0.0,6,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968566841571492,2026-11-29T16:09:26.841571492Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968567842457544,2026-11-29T16:09:27.842457544Z,ok,0.9991146425524063,7,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968567842457544,2026-11-29T16:09:27.842457544Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968568842995683,2026-11-29T16:09:28.842995683Z,ok,0.0,7,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968568842995683,2026-11-29T16:09:28.842995683Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968569843692411,2026-11-29T16:09:29.843692411Z,ok,0.0,7,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968569843692411,2026-11-29T16:09:29.843692411Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968570844408030,2026-11-29T16:09:30.844408030Z,ok,0.0,7,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968570844408030,2026-11-29T16:09:30.844408030Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968571845076687,2026-11-29T16:09:31.845076687Z,ok,0.0,7,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968571845076687,2026-11-29T16:09:31.845076687Z,ok,0.0,0,1576,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4851,proc,1795968572828139305,2026-11-29T16:09:32.828139305Z,ok,0.0,7,17028,0,0,
+C,C-inotify-idle-dde3585f-671b-4692-9c15-51693f338901,0,inotify,idle,4853,proc,1795968572828139305,2026-11-29T16:09:32.828139305Z,ok,0.0,0,1576,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968573114637500,2026-11-29T16:09:33.114637500Z,ok,,3,17144,,,baseline sample; interval deltas unavailable
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968573114637500,2026-11-29T16:09:33.114637500Z,ok,,0,1580,,,baseline sample; interval deltas unavailable
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968574115258713,2026-11-29T16:09:34.115258713Z,ok,0.0,3,17212,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968574115258713,2026-11-29T16:09:34.115258713Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968575115837089,2026-11-29T16:09:35.115837089Z,ok,0.9994214189498323,4,17216,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968575115837089,2026-11-29T16:09:35.115837089Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968576116441270,2026-11-29T16:09:36.116441270Z,ok,0.9993966083013262,5,17220,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968576116441270,2026-11-29T16:09:36.116441270Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968577117023612,2026-11-29T16:09:37.117023612Z,ok,0.0,5,17220,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968577117023612,2026-11-29T16:09:37.117023612Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968578117831958,2026-11-29T16:09:38.117831958Z,ok,0.9991924786178004,6,17224,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968578117831958,2026-11-29T16:09:38.117831958Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968579118419203,2026-11-29T16:09:39.118419203Z,ok,0.0,6,17228,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968579118419203,2026-11-29T16:09:39.118419203Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968580119035853,2026-11-29T16:09:40.119035853Z,ok,0.0,6,17228,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968580119035853,2026-11-29T16:09:40.119035853Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968581119672582,2026-11-29T16:09:41.119672582Z,ok,0.0,6,17236,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968581119672582,2026-11-29T16:09:41.119672582Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968582120426506,2026-11-29T16:09:42.120426506Z,ok,0.9992461676918524,7,17240,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968582120426506,2026-11-29T16:09:42.120426506Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968583120955289,2026-11-29T16:09:43.120955289Z,ok,0.0,7,17244,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968583120955289,2026-11-29T16:09:43.120955289Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968584121632228,2026-11-29T16:09:44.121632228Z,ok,0.0,7,17248,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968584121632228,2026-11-29T16:09:44.121632228Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968585122209236,2026-11-29T16:09:45.122209236Z,ok,0.0,7,17248,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968585122209236,2026-11-29T16:09:45.122209236Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968586123382866,2026-11-29T16:09:46.123382866Z,ok,0.998835490662953,8,17252,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968586123382866,2026-11-29T16:09:46.123382866Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968587124161788,2026-11-29T16:09:47.124161788Z,ok,0.0,8,17252,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968587124161788,2026-11-29T16:09:47.124161788Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968588124728195,2026-11-29T16:09:48.124728195Z,ok,0.9994338826702901,9,17256,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968588124728195,2026-11-29T16:09:48.124728195Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968589125345729,2026-11-29T16:09:49.125345729Z,ok,0.0,9,17256,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968589125345729,2026-11-29T16:09:49.125345729Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968590125867195,2026-11-29T16:09:50.125867195Z,ok,0.0,9,17260,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968590125867195,2026-11-29T16:09:50.125867195Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968591126564871,2026-11-29T16:09:51.126564871Z,ok,0.0,9,17264,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968591126564871,2026-11-29T16:09:51.126564871Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968592127063076,2026-11-29T16:09:52.127063076Z,ok,1.9990052689910953,11,17264,0,4096,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968592127063076,2026-11-29T16:09:52.127063076Z,ok,0.0,0,1580,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4855,proc,1795968593114773908,2026-11-29T16:09:53.114773908Z,ok,0.0,11,17268,0,0,
+C,C-inotify-active-e7d4cc39-f150-4334-b3c2-74204c63d2fc,0,inotify,active,4856,proc,1795968593114773908,2026-11-29T16:09:53.114773908Z,ok,0.0,0,1580,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968594014796196,2026-11-29T16:09:54.014796196Z,ok,,0,7552,,,baseline sample; interval deltas unavailable
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968594014796196,2026-11-29T16:09:54.014796196Z,ok,,0,2636,,,baseline sample; interval deltas unavailable
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968595015359099,2026-11-29T16:09:55.015359099Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968595015359099,2026-11-29T16:09:55.015359099Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968596015922044,2026-11-29T16:09:56.015922044Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968596015922044,2026-11-29T16:09:56.015922044Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968597016590741,2026-11-29T16:09:57.016590741Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968597016590741,2026-11-29T16:09:57.016590741Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968598017534125,2026-11-29T16:09:58.017534125Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968598017534125,2026-11-29T16:09:58.017534125Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968599018555885,2026-11-29T16:09:59.018555885Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968599018555885,2026-11-29T16:09:59.018555885Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968600019198417,2026-11-29T16:10:00.019198417Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968600019198417,2026-11-29T16:10:00.019198417Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968601019718057,2026-11-29T16:10:01.019718057Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968601019718057,2026-11-29T16:10:01.019718057Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968602020371861,2026-11-29T16:10:02.020371861Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968602020371861,2026-11-29T16:10:02.020371861Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968603020897224,2026-11-29T16:10:03.020897224Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968603020897224,2026-11-29T16:10:03.020897224Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968604021544346,2026-11-29T16:10:04.021544346Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968604021544346,2026-11-29T16:10:04.021544346Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968605022285155,2026-11-29T16:10:05.022285155Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968605022285155,2026-11-29T16:10:05.022285155Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968606022903832,2026-11-29T16:10:06.022903832Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968606022903832,2026-11-29T16:10:06.022903832Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968607023463940,2026-11-29T16:10:07.023463940Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968607023463940,2026-11-29T16:10:07.023463940Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968608024636120,2026-11-29T16:10:08.024636120Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968608024636120,2026-11-29T16:10:08.024636120Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968609025333956,2026-11-29T16:10:09.025333956Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968609025333956,2026-11-29T16:10:09.025333956Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968610025973745,2026-11-29T16:10:10.025973745Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968610025973745,2026-11-29T16:10:10.025973745Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968611026561878,2026-11-29T16:10:11.026561878Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968611026561878,2026-11-29T16:10:11.026561878Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968612027447970,2026-11-29T16:10:12.027447970Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968612027447970,2026-11-29T16:10:12.027447970Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968613028636456,2026-11-29T16:10:13.028636456Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968613028636456,2026-11-29T16:10:13.028636456Z,ok,0.0,0,2636,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5285,proc,1795968614014889748,2026-11-29T16:10:14.014889748Z,ok,0.0,0,7552,0,0,
+C,C-auditd-idle-0a9c1c9f-208f-4485-9de6-59fa14dd9ed5,0,auditd,idle,5286,proc,1795968614014889748,2026-11-29T16:10:14.014889748Z,ok,0.0,0,2636,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968614445634540,2026-11-29T16:10:14.445634540Z,ok,,0,7540,,,baseline sample; interval deltas unavailable
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968614445634540,2026-11-29T16:10:14.445634540Z,ok,,0,2600,,,baseline sample; interval deltas unavailable
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968615446258163,2026-11-29T16:10:15.446258163Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968615446258163,2026-11-29T16:10:15.446258163Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968616446778912,2026-11-29T16:10:16.446778912Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968616446778912,2026-11-29T16:10:16.446778912Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968617447378585,2026-11-29T16:10:17.447378585Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968617447378585,2026-11-29T16:10:17.447378585Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968618448023617,2026-11-29T16:10:18.448023617Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968618448023617,2026-11-29T16:10:18.448023617Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968619448949444,2026-11-29T16:10:19.448949444Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968619448949444,2026-11-29T16:10:19.448949444Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968620450394661,2026-11-29T16:10:20.450394661Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968620450394661,2026-11-29T16:10:20.450394661Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968621451100805,2026-11-29T16:10:21.451100805Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968621451100805,2026-11-29T16:10:21.451100805Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968622451881348,2026-11-29T16:10:22.451881348Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968622451881348,2026-11-29T16:10:22.451881348Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968623452889777,2026-11-29T16:10:23.452889777Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968623452889777,2026-11-29T16:10:23.452889777Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968624453608058,2026-11-29T16:10:24.453608058Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968624453608058,2026-11-29T16:10:24.453608058Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968625454193158,2026-11-29T16:10:25.454193158Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968625454193158,2026-11-29T16:10:25.454193158Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968626454755617,2026-11-29T16:10:26.454755617Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968626454755617,2026-11-29T16:10:26.454755617Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968627455455115,2026-11-29T16:10:27.455455115Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968627455455115,2026-11-29T16:10:27.455455115Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968628456295003,2026-11-29T16:10:28.456295003Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968628456295003,2026-11-29T16:10:28.456295003Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968629457545864,2026-11-29T16:10:29.457545864Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968629457545864,2026-11-29T16:10:29.457545864Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968630458180062,2026-11-29T16:10:30.458180062Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968630458180062,2026-11-29T16:10:30.458180062Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968631458995313,2026-11-29T16:10:31.458995313Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968631458995313,2026-11-29T16:10:31.458995313Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968632459794111,2026-11-29T16:10:32.459794111Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968632459794111,2026-11-29T16:10:32.459794111Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968633460364748,2026-11-29T16:10:33.460364748Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968633460364748,2026-11-29T16:10:33.460364748Z,ok,0.0,0,2600,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5305,proc,1795968634445799397,2026-11-29T16:10:34.445799397Z,ok,0.0,0,7540,0,0,
+C,C-auditd-active-56f70a25-70c5-451e-833a-b19c7d80a7b8,0,auditd,active,5306,proc,1795968634445799397,2026-11-29T16:10:34.445799397Z,ok,0.0,0,2600,0,0,

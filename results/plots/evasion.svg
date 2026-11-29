@@ -15,46 +15,49 @@
 <text x="70" y="64.0" text-anchor="end" font-size="11">1.00</text>
 <line class="axis" x1="80" x2="80" y1="60" y2="430"/>
 <line class="axis" x1="80" x2="970" y1="430" y2="430"/>
-<rect class="bar" x="90.2" y="430.0" width="43.2" height="0.0"/>
-<text x="111.8" y="424.0" text-anchor="middle" font-size="11">0.00</text>
-<text x="111.8" y="448.0" text-anchor="end" transform="rotate(-45 111.8 448.0)" font-size="11">auditd / cron / timing</text>
-<rect class="bar" x="153.7" y="430.0" width="43.2" height="0.0"/>
-<text x="175.4" y="424.0" text-anchor="middle" font-size="11">0.00</text>
-<text x="175.4" y="448.0" text-anchor="end" transform="rotate(-45 175.4 448.0)" font-size="11">auditd / ld_preload / path</text>
-<rect class="bar" x="217.3" y="60.0" width="43.2" height="370.0"/>
-<text x="238.9" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="238.9" y="448.0" text-anchor="end" transform="rotate(-45 238.9 448.0)" font-size="11">auditd / ld_preload / timing</text>
-<rect class="bar" x="280.9" y="430.0" width="43.2" height="0.0"/>
-<text x="302.5" y="424.0" text-anchor="middle" font-size="11">0.00</text>
-<text x="302.5" y="448.0" text-anchor="end" transform="rotate(-45 302.5 448.0)" font-size="11">auditd / shell_rc / path</text>
-<rect class="bar" x="344.5" y="60.0" width="43.2" height="370.0"/>
-<text x="366.1" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="366.1" y="448.0" text-anchor="end" transform="rotate(-45 366.1 448.0)" font-size="11">auditd / shell_rc / timing</text>
-<rect class="bar" x="408.0" y="430.0" width="43.2" height="0.0"/>
-<text x="429.6" y="424.0" text-anchor="middle" font-size="11">0.00</text>
-<text x="429.6" y="448.0" text-anchor="end" transform="rotate(-45 429.6 448.0)" font-size="11">baseline_diff / cron / timing</text>
-<rect class="bar" x="471.6" y="430.0" width="43.2" height="0.0"/>
-<text x="493.2" y="424.0" text-anchor="middle" font-size="11">0.00</text>
-<text x="493.2" y="448.0" text-anchor="end" transform="rotate(-45 493.2 448.0)" font-size="11">baseline_diff / ld_preload / path</text>
-<rect class="bar" x="535.2" y="60.0" width="43.2" height="370.0"/>
-<text x="556.8" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="556.8" y="448.0" text-anchor="end" transform="rotate(-45 556.8 448.0)" font-size="11">baseline_diff / ld_preload / timing</text>
-<rect class="bar" x="598.7" y="430.0" width="43.2" height="0.0"/>
-<text x="620.4" y="424.0" text-anchor="middle" font-size="11">0.00</text>
-<text x="620.4" y="448.0" text-anchor="end" transform="rotate(-45 620.4 448.0)" font-size="11">baseline_diff / shell_rc / path</text>
-<rect class="bar" x="662.3" y="60.0" width="43.2" height="370.0"/>
-<text x="683.9" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="683.9" y="448.0" text-anchor="end" transform="rotate(-45 683.9 448.0)" font-size="11">baseline_diff / shell_rc / timing</text>
-<rect class="bar" x="725.9" y="430.0" width="43.2" height="0.0"/>
-<text x="747.5" y="424.0" text-anchor="middle" font-size="11">0.00</text>
-<text x="747.5" y="448.0" text-anchor="end" transform="rotate(-45 747.5 448.0)" font-size="11">inotify / ld_preload / path</text>
-<rect class="bar" x="789.5" y="60.0" width="43.2" height="370.0"/>
-<text x="811.1" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="811.1" y="448.0" text-anchor="end" transform="rotate(-45 811.1 448.0)" font-size="11">inotify / ld_preload / timing</text>
-<rect class="bar" x="853.0" y="430.0" width="43.2" height="0.0"/>
-<text x="874.6" y="424.0" text-anchor="middle" font-size="11">0.00</text>
-<text x="874.6" y="448.0" text-anchor="end" transform="rotate(-45 874.6 448.0)" font-size="11">inotify / shell_rc / path</text>
-<rect class="bar" x="916.6" y="60.0" width="43.2" height="370.0"/>
-<text x="938.2" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="938.2" y="448.0" text-anchor="end" transform="rotate(-45 938.2 448.0)" font-size="11">inotify / shell_rc / timing</text>
+<rect class="bar" x="89.5" y="60.0" width="40.3" height="370.0"/>
+<text x="109.7" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="109.7" y="448.0" text-anchor="end" transform="rotate(-45 109.7 448.0)" font-size="11">auditd / cron / timing</text>
+<rect class="bar" x="148.8" y="430.0" width="40.3" height="0.0"/>
+<text x="169.0" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="169.0" y="448.0" text-anchor="end" transform="rotate(-45 169.0 448.0)" font-size="11">auditd / ld_preload / path</text>
+<rect class="bar" x="208.2" y="60.0" width="40.3" height="370.0"/>
+<text x="228.3" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="228.3" y="448.0" text-anchor="end" transform="rotate(-45 228.3 448.0)" font-size="11">auditd / ld_preload / timing</text>
+<rect class="bar" x="267.5" y="430.0" width="40.3" height="0.0"/>
+<text x="287.7" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="287.7" y="448.0" text-anchor="end" transform="rotate(-45 287.7 448.0)" font-size="11">auditd / shell_rc / path</text>
+<rect class="bar" x="326.8" y="60.0" width="40.3" height="370.0"/>
+<text x="347.0" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="347.0" y="448.0" text-anchor="end" transform="rotate(-45 347.0 448.0)" font-size="11">auditd / shell_rc / timing</text>
+<rect class="bar" x="386.2" y="60.0" width="40.3" height="370.0"/>
+<text x="406.3" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="406.3" y="448.0" text-anchor="end" transform="rotate(-45 406.3 448.0)" font-size="11">baseline_diff / cron / timing</text>
+<rect class="bar" x="445.5" y="430.0" width="40.3" height="0.0"/>
+<text x="465.7" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="465.7" y="448.0" text-anchor="end" transform="rotate(-45 465.7 448.0)" font-size="11">baseline_diff / ld_preload / path</text>
+<rect class="bar" x="504.8" y="60.0" width="40.3" height="370.0"/>
+<text x="525.0" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="525.0" y="448.0" text-anchor="end" transform="rotate(-45 525.0 448.0)" font-size="11">baseline_diff / ld_preload / timing</text>
+<rect class="bar" x="564.2" y="430.0" width="40.3" height="0.0"/>
+<text x="584.3" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="584.3" y="448.0" text-anchor="end" transform="rotate(-45 584.3 448.0)" font-size="11">baseline_diff / shell_rc / path</text>
+<rect class="bar" x="623.5" y="60.0" width="40.3" height="370.0"/>
+<text x="643.7" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="643.7" y="448.0" text-anchor="end" transform="rotate(-45 643.7 448.0)" font-size="11">baseline_diff / shell_rc / timing</text>
+<rect class="bar" x="682.8" y="60.0" width="40.3" height="370.0"/>
+<text x="703.0" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="703.0" y="448.0" text-anchor="end" transform="rotate(-45 703.0 448.0)" font-size="11">inotify / cron / timing</text>
+<rect class="bar" x="742.2" y="430.0" width="40.3" height="0.0"/>
+<text x="762.3" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="762.3" y="448.0" text-anchor="end" transform="rotate(-45 762.3 448.0)" font-size="11">inotify / ld_preload / path</text>
+<rect class="bar" x="801.5" y="60.0" width="40.3" height="370.0"/>
+<text x="821.7" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="821.7" y="448.0" text-anchor="end" transform="rotate(-45 821.7 448.0)" font-size="11">inotify / ld_preload / timing</text>
+<rect class="bar" x="860.8" y="430.0" width="40.3" height="0.0"/>
+<text x="881.0" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="881.0" y="448.0" text-anchor="end" transform="rotate(-45 881.0 448.0)" font-size="11">inotify / shell_rc / path</text>
+<rect class="bar" x="920.2" y="60.0" width="40.3" height="370.0"/>
+<text x="940.3" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="940.3" y="448.0" text-anchor="end" transform="rotate(-45 940.3 448.0)" font-size="11">inotify / shell_rc / timing</text>
 </svg>
