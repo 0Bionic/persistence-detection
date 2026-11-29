@@ -1,12 +1,17 @@
 #!/usr/bin/env bash
 # Installs everything needed for the persistence-detection project.
 # Target: Ubuntu 24.04 VM (see docs/VM_SETUP.md).
-# Run as your normal user (NOT with sudo) from the repo root:  bash setup.sh
-# Safe to re-run.
+# Run as your normal user (NOT with sudo). Safe to re-run.
+#
+# One-shot mode: this file is self-contained, so it also works saved
+# standalone on a totally fresh VM with no repo cloned yet — e.g.
+#   curl -fsSL https://raw.githubusercontent.com/0Bionic/persistence-detection/integration/setup.sh -o setup.sh
+#   bash setup.sh
+# It detects it isn't running from inside a git checkout, clones the repo
+# itself, then re-execs this same script from inside the clone to do the
+# actual setup. Already have the repo? `cd persistence-detection && bash
+# setup.sh` skips all of that and behaves exactly as before.
 set -euo pipefail
-
-REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-cd "$REPO_DIR"
 
 say()  { printf '\n\033[1;34m==> %s\033[0m\n' "$*"; }
 warn() { printf '\033[1;33m[warn] %s\033[0m\n' "$*"; }
@@ -15,6 +20,38 @@ fail() { printf '\033[1;31m[fail] %s\033[0m\n' "$*"; exit 1; }
 # --- Preflight -------------------------------------------------------------
 [[ $EUID -eq 0 ]] && fail "Run as your normal user, not root/sudo. The script calls sudo itself."
 command -v sudo >/dev/null || fail "sudo is not installed."
+
+# --- Bootstrap: clone the repo if we're not already running from inside it -
+REPO_URL="https://github.com/0Bionic/persistence-detection.git"
+REPO_BRANCH="integration"
+DEFAULT_CLONE_DIR="$HOME/persistence-detection"
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if [[ ! -d "$SCRIPT_DIR/.git" ]]; then
+  say "Not running from inside a git checkout — cloning the repo"
+  if ! command -v git >/dev/null; then
+    sudo -v
+    sudo apt-get update
+    sudo DEBIAN_FRONTEND=noninteractive apt-get install -y git
+  fi
+
+  if [[ -d "$DEFAULT_CLONE_DIR/.git" ]]; then
+    say "Repo already exists at $DEFAULT_CLONE_DIR — fetching latest instead of re-cloning"
+    git -C "$DEFAULT_CLONE_DIR" fetch origin
+    git -C "$DEFAULT_CLONE_DIR" checkout "$REPO_BRANCH"
+    git -C "$DEFAULT_CLONE_DIR" pull --ff-only origin "$REPO_BRANCH"
+  elif [[ -e "$DEFAULT_CLONE_DIR" ]]; then
+    fail "$DEFAULT_CLONE_DIR exists and isn't a git checkout — move it aside and re-run."
+  else
+    git clone --branch "$REPO_BRANCH" "$REPO_URL" "$DEFAULT_CLONE_DIR"
+  fi
+
+  say "Re-running setup.sh from the cloned repo at $DEFAULT_CLONE_DIR"
+  exec bash "$DEFAULT_CLONE_DIR/setup.sh" "$@"
+fi
+
+REPO_DIR="$SCRIPT_DIR"
+cd "$REPO_DIR"
 
 if [[ -r /etc/os-release ]]; then
   . /etc/os-release
@@ -65,6 +102,25 @@ sudo usermod -aG adm "$USER"
 
 mkdir -p implants detectors experiments analysis results
 
+# --- Claude Code CLI ---------------------------------------------------------
+# Official native installer (no Node.js needed); "stable" channel so an
+# unattended VM setup doesn't pick up a fresh regression. Login is
+# interactive (opens a browser for OAuth, or honors ANTHROPIC_API_KEY) —
+# intentionally not automated here; run `claude` yourself afterwards.
+say "Installing Claude Code CLI"
+if command -v claude >/dev/null; then
+  say "claude already installed ($(claude --version 2>/dev/null || echo 'version unknown')) — skipping"
+else
+  curl -fsSL https://claude.ai/install.sh | bash -s stable
+fi
+# The installer puts the binary in ~/.local/bin; make sure that's on PATH,
+# both for this shell (so the check below can find it right away) and for
+# future ones.
+if ! grep -q '\.local/bin' "$HOME/.bashrc" 2>/dev/null; then
+  echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$HOME/.bashrc"
+fi
+export PATH="$HOME/.local/bin:$PATH"
+
 # --- Record the environment (proposal section 4.1) -------------------------
 say "Recording system info to results/system_info.txt"
 {
@@ -83,7 +139,7 @@ cat "results/system_info_$(hostname).txt"
 # --- Checks ----------------------------------------------------------------
 say "Checks"
 ok=1
-for cmd in inotifywait pidstat auditctl ausearch python3 gcc crontab jq bc; do
+for cmd in inotifywait pidstat auditctl ausearch python3 gcc crontab jq bc claude; do
   if command -v "$cmd" >/dev/null; then echo "  ok   $cmd"; else echo "  MISSING $cmd"; ok=0; fi
 done
 for svc in cron auditd ssh; do
@@ -94,7 +150,7 @@ python3 -c 'import pandas, matplotlib' 2>/dev/null && echo "  ok   python pandas
 echo "  date +%s.%N -> $(date +%s.%N)"
 
 if [[ $ok -eq 1 ]]; then
-  say "Setup done. Log out and back in once (for the adm group), then take a VM snapshot named 'clean'."
+  say "Setup done. Log out and back in once (for the adm group), run 'claude' to log in, then take a VM snapshot named 'clean'."
 else
   fail "Some checks failed, see above."
 fi

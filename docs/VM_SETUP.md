@@ -44,6 +44,7 @@ In UTM, use "Shared Network" and SSH to the VM's IP (`ip -4 addr` inside the VM)
 sudo apt install -y git
 git clone https://github.com/0Bionic/persistence-detection.git
 cd persistence-detection
+git checkout integration   # the active branch — main doesn't have the runners yet
 ```
 
 (Ask Hamza to add you as a collaborator on the GitHub repo so you can push.)
@@ -54,16 +55,29 @@ cd persistence-detection
 bash setup.sh        # run as your normal user, NOT with sudo
 ```
 
+`setup.sh` is also self-contained: if you'd rather skip step 3 entirely and
+just grab the one file, it'll clone the repo (on `integration`) itself and
+re-run from inside the clone:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/0Bionic/persistence-detection/integration/setup.sh -o setup.sh
+bash setup.sh
+```
+
 What the script does:
 - Installs `auditd`, `inotify-tools`, `sysstat` (`pidstat`), `cron`, `openssh-server`, `build-essential` (`gcc`, needed for the LD_PRELOAD library), Python 3 with pandas and matplotlib, plus `jq` and `bc`.
 - Enables `cron`, `auditd` and `ssh`, and turns on systemd linger for your user so user units keep running after logout.
 - Raises the inotify watch limit to 524288.
 - Creates `~/.config/systemd/user`, `~/.config/autostart` and `~/.ssh/authorized_keys` so the detectors have paths to watch.
 - Adds you to the `adm` group so you can read audit logs.
+- Installs the Claude Code CLI (native installer, `stable` channel) if it
+  isn't already there.
 - Writes your VM's specs to `results/system_info_<hostname>.txt`.
 - Runs checks and prints `Setup done` if everything is working.
 
-After it finishes, **log out and log back in** (needed for the `adm` group).
+After it finishes, **log out and log back in** (needed for the `adm` group),
+and run `claude` once to log in (interactive — opens a browser for OAuth, or
+honors `ANTHROPIC_API_KEY` if you'd rather set that).
 
 ## 5. Take the clean snapshot
 
