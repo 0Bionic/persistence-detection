@@ -1,0 +1,9 @@
+[exp] [D timing i=5] cron trial 0: held 1s, still_detected=True (['baseline_diff', 'inotify', 'auditd'])
+[exp] [D timing i=5] shell_rc trial 0: held 1s, still_detected=True (['baseline_diff', 'inotify', 'auditd'])
+[exp] [D timing i=5] ld_preload trial 0: held 1s, still_detected=True (['baseline_diff', 'inotify', 'auditd'])
+[exp] [D timing i=30] cron trial 0: held 10s, still_detected=True (['baseline_diff', 'inotify', 'auditd'])
+[exp] [D timing i=30] shell_rc trial 0: held 10s, still_detected=True (['baseline_diff', 'inotify', 'auditd'])
+[exp] [D timing i=30] ld_preload trial 0: held 10s, still_detected=True (['baseline_diff', 'inotify', 'auditd'])
+[exp] [D path] shell_rc trial 0: still_detected=False (['baseline_diff', 'inotify', 'auditd'])
+[exp] [D path] ld_preload trial 0: still_detected=False (['baseline_diff', 'inotify', 'auditd'])
+[exp] done. evasion results: results/evasion_results.jsonl

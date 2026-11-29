@@ -1,7 +1,7 @@
 experiment_id,detector,phase,sample_count,process_count,valid_cpu_samples,mean_cpu_percent,max_cpu_percent,valid_memory_samples,mean_resident_memory_kb,max_resident_memory_kb,valid_read_delta_samples,mean_read_bytes_delta,total_read_bytes_delta,valid_write_delta_samples,mean_write_bytes_delta,total_write_bytes_delta,missing_measurement_fields,data_status
-C,auditd,active,42,2,40,0.0,0.0,42,5070.0,7540.0,40,0.0,0,40,0.0,0,6,partial
-C,auditd,idle,42,2,40,0.0,0.0,42,5094.0,7552.0,40,0.0,0,40,0.0,0,6,partial
-C,baseline_diff,active,21,1,20,0.0,0.0,21,20196.0,20196.0,20,0.0,0,20,0.0,0,3,partial
-C,baseline_diff,idle,21,1,20,0.0,0.0,21,20192.0,20192.0,20,0.0,0,20,0.0,0,3,partial
-C,inotify,active,42,2,40,0.19986328289712874,1.9990052689910953,42,9408.57142857143,17268.0,40,0.0,0,40,1536.0,61440,6,partial
-C,inotify,idle,42,2,40,0.07492476876031776,0.9994654189298312,42,9302.0,17028.0,40,0.0,0,40,0.0,0,6,partial
+C,auditd,active,84,4,80,0.0,0.0,84,5095.0,7540.0,80,0.0,0,80,0.0,0,12,partial
+C,auditd,idle,84,4,80,0.0,0.0,84,5093.0,7552.0,80,0.0,0,80,0.0,0,12,partial
+C,baseline_diff,active,42,2,40,0.0,0.0,42,20198.0,20200.0,40,0.0,0,40,0.0,0,6,partial
+C,baseline_diff,idle,42,2,40,0.0,0.0,42,20196.0,20200.0,40,0.0,0,40,0.0,0,6,partial
+C,inotify,active,84,4,80,0.18736142708245082,1.9990052689910953,84,9380.190476190477,17268.0,80,0.0,0,80,1587.2,126976,12,partial
+C,inotify,idle,84,4,80,0.09990520637496125,0.9994729689081753,84,9303.0,17032.0,80,0.0,0,80,0.0,0,12,partial

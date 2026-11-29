@@ -1,0 +1,13 @@
+[exp] [A interval=5] cron trial 0: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] cron trial 0: 2 alert(s) for plant_event_id=plant-90a93c63-b003-49b9-aa04-5a60135ff70b
+[exp] [A interval=5] shell_rc trial 0: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] shell_rc trial 0: 5 alert(s) for plant_event_id=plant-c2d282c2-be8f-432d-87d4-f73bf0daae26
+[exp] [A interval=5] ld_preload trial 0: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ld_preload trial 0: 3 alert(s) for plant_event_id=plant-bb419353-4ceb-4b81-9d8d-0a7a4968fcb7
+[exp] [A interval=30] cron trial 0: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] cron trial 0: 2 alert(s) for plant_event_id=plant-2d0bd726-6ebc-4ba7-882e-55d9162ef35a
+[exp] [A interval=30] shell_rc trial 0: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] shell_rc trial 0: 5 alert(s) for plant_event_id=plant-a66cabad-6058-41d3-bf4d-38b722a9c110
+[exp] [A interval=30] ld_preload trial 0: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ld_preload trial 0: 3 alert(s) for plant_event_id=plant-fbc2634f-1ad2-40d3-a13e-d44b5c22c21c
+[exp] done. plants: results/plants.jsonl  alerts: results/alerts.jsonl

@@ -353,9 +353,17 @@ def _path_matches(path: str, configured_paths: Iterable[str], path_kind: str) ->
 
 def _group_paths(group: AuditSerialGroup, configured_paths: Iterable[str], path_kind: str) -> list[str]:
     paths: set[str] = set()
+    cwd = next(
+        (r.fields.get("cwd") for r in group.records if r.record_type.upper() == "CWD" and r.fields.get("cwd")),
+        None,
+    )
     for record in group.records:
         candidate = record.fields.get("name")
         if candidate and candidate not in {"?", "(null)"}:
+            # PATH names are relative to the CWD record when not absolute
+            # (e.g. crontab(1) logs "crontabs/<user>" with cwd=/var/spool/cron).
+            if cwd and not candidate.startswith("/"):
+                candidate = os.path.join(cwd, candidate)
             normalized = normalize_path(candidate)
             if _path_matches(normalized, configured_paths, path_kind):
                 paths.add(normalized)

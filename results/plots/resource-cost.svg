@@ -17,31 +17,31 @@
 <text x="338.8" y="270.0" text-anchor="middle" font-size="10">0.00</text>
 <text x="338.8" y="291.0" text-anchor="end" transform="rotate(-45 338.8 291.0)" font-size="10">baseline_diff / idle</text>
 <rect class="bar" x="387.7" y="100.0" width="47.1" height="175.0"/>
-<text x="411.2" y="95.0" text-anchor="middle" font-size="10">0.20</text>
+<text x="411.2" y="95.0" text-anchor="middle" font-size="10">0.19</text>
 <text x="411.2" y="291.0" text-anchor="end" transform="rotate(-45 411.2 291.0)" font-size="10">inotify / active</text>
-<rect class="bar" x="460.2" y="209.4" width="47.1" height="65.6"/>
-<text x="483.8" y="204.4" text-anchor="middle" font-size="10">0.07</text>
+<rect class="bar" x="460.2" y="181.7" width="47.1" height="93.3"/>
+<text x="483.8" y="176.7" text-anchor="middle" font-size="10">0.10</text>
 <text x="483.8" y="291.0" text-anchor="end" transform="rotate(-45 483.8 291.0)" font-size="10">inotify / idle</text>
 <text x="815.0" y="80" text-anchor="middle" font-size="14" font-weight="bold">Mean resident memory (KiB)</text>
 <line class="axis" x1="615" x2="615" y1="100" y2="275"/>
 <line class="axis" x1="615" x2="1050" y1="275" y2="275"/>
-<rect class="bar" x="627.7" y="231.1" width="47.1" height="43.9"/>
-<text x="651.2" y="226.1" text-anchor="middle" font-size="10">5070.00</text>
+<rect class="bar" x="627.7" y="230.9" width="47.1" height="44.1"/>
+<text x="651.2" y="225.9" text-anchor="middle" font-size="10">5095.00</text>
 <text x="651.2" y="291.0" text-anchor="end" transform="rotate(-45 651.2 291.0)" font-size="10">auditd / active</text>
 <rect class="bar" x="700.2" y="230.9" width="47.1" height="44.1"/>
-<text x="723.8" y="225.9" text-anchor="middle" font-size="10">5094.00</text>
+<text x="723.8" y="225.9" text-anchor="middle" font-size="10">5093.00</text>
 <text x="723.8" y="291.0" text-anchor="end" transform="rotate(-45 723.8 291.0)" font-size="10">auditd / idle</text>
 <rect class="bar" x="772.7" y="100.0" width="47.1" height="175.0"/>
-<text x="796.2" y="95.0" text-anchor="middle" font-size="10">20196.00</text>
+<text x="796.2" y="95.0" text-anchor="middle" font-size="10">20198.00</text>
 <text x="796.2" y="291.0" text-anchor="end" transform="rotate(-45 796.2 291.0)" font-size="10">baseline_diff / active</text>
 <rect class="bar" x="845.2" y="100.0" width="47.1" height="175.0"/>
-<text x="868.8" y="95.0" text-anchor="middle" font-size="10">20192.00</text>
+<text x="868.8" y="95.0" text-anchor="middle" font-size="10">20196.00</text>
 <text x="868.8" y="291.0" text-anchor="end" transform="rotate(-45 868.8 291.0)" font-size="10">baseline_diff / idle</text>
-<rect class="bar" x="917.7" y="193.5" width="47.1" height="81.5"/>
-<text x="941.2" y="188.5" text-anchor="middle" font-size="10">9408.57</text>
+<rect class="bar" x="917.7" y="193.7" width="47.1" height="81.3"/>
+<text x="941.2" y="188.7" text-anchor="middle" font-size="10">9380.19</text>
 <text x="941.2" y="291.0" text-anchor="end" transform="rotate(-45 941.2 291.0)" font-size="10">inotify / active</text>
 <rect class="bar" x="990.2" y="194.4" width="47.1" height="80.6"/>
-<text x="1013.8" y="189.4" text-anchor="middle" font-size="10">9302.00</text>
+<text x="1013.8" y="189.4" text-anchor="middle" font-size="10">9303.00</text>
 <text x="1013.8" y="291.0" text-anchor="end" transform="rotate(-45 1013.8 291.0)" font-size="10">inotify / idle</text>
 <text x="285.0" y="430" text-anchor="middle" font-size="14" font-weight="bold">Mean read bytes/sample</text>
 <line class="axis" x1="85" x2="85" y1="450" y2="625"/>
@@ -80,7 +80,7 @@
 <text x="868.8" y="620.0" text-anchor="middle" font-size="10">0.00</text>
 <text x="868.8" y="641.0" text-anchor="end" transform="rotate(-45 868.8 641.0)" font-size="10">baseline_diff / idle</text>
 <rect class="bar" x="917.7" y="450.0" width="47.1" height="175.0"/>
-<text x="941.2" y="445.0" text-anchor="middle" font-size="10">1536.00</text>
+<text x="941.2" y="445.0" text-anchor="middle" font-size="10">1587.20</text>
 <text x="941.2" y="641.0" text-anchor="end" transform="rotate(-45 941.2 641.0)" font-size="10">inotify / active</text>
 <rect class="bar" x="990.2" y="625.0" width="47.1" height="0.0"/>
 <text x="1013.8" y="620.0" text-anchor="middle" font-size="10">0.00</text>
