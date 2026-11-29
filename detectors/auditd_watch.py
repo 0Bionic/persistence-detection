@@ -104,7 +104,7 @@ class AuditLogProcess:
 CommandRunner = Callable[..., Any]
 
 
-PARENT_DIR_WATCH_TECHNIQUES = frozenset({"cron"})
+PARENT_DIR_WATCH_TECHNIQUES = frozenset({"cron", "ssh_authorized_keys"})
 
 
 def project_rule_key(technique: str) -> str:
@@ -180,7 +180,8 @@ def install_rules(
     }
     installed: list[AuditRule] = []
     for path in desired_paths:
-        # crontab(1) replaces the file via rename, which orphans an inode-based
+        # crontab(1) and tools that rewrite authorized_keys (sed -i, editors,
+        # temp-file + mv) replace the file via rename, which orphans an inode-based
         # file watch. Watch the parent directory instead; events are still
         # filtered to the configured file path when alerts are emitted.
         if technique in PARENT_DIR_WATCH_TECHNIQUES and entry.path_kind == "file":

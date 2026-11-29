@@ -96,6 +96,21 @@ chmod 700 "$HOME/.ssh"
 touch "$HOME/.ssh/authorized_keys"
 chmod 600 "$HOME/.ssh/authorized_keys"
 
+# Passwordless SSH to localhost: Experiment B's "ssh login" activity (and the
+# ssh_authorized_keys implant's real trigger) need to log in non-interactively.
+# Done here, before any detector baseline is taken, so this key is part of the
+# clean state rather than showing up as an implant.
+say "Setting up passwordless SSH to localhost"
+[[ -f "$HOME/.ssh/id_ed25519" ]] || ssh-keygen -t ed25519 -N '' -C "$USER@persistence-detection-local" -f "$HOME/.ssh/id_ed25519" >/dev/null
+grep -qxF "$(cat "$HOME/.ssh/id_ed25519.pub")" "$HOME/.ssh/authorized_keys" \
+  || cat "$HOME/.ssh/id_ed25519.pub" >> "$HOME/.ssh/authorized_keys"
+if ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes \
+     -o ConnectTimeout=5 -o LogLevel=ERROR "$USER@localhost" true 2>/dev/null; then
+  echo "  ok   passwordless ssh to localhost"
+else
+  echo "  WARNING: passwordless ssh to localhost failed (is sshd running with pubkey auth?)"
+fi
+
 # Add the user to the adm group so they can read /var/log/audit without sudo
 # after the next login.
 sudo usermod -aG adm "$USER"
