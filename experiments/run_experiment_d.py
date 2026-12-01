@@ -38,6 +38,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import json
 import shutil
 import sys
 import time
@@ -81,6 +82,27 @@ def _any_alert_for_run(alerts_path: Path, run_id: str) -> bool:
         return any(needle in line for line in stream)
 
 
+def _detectors_alerting(alerts_path: Path, run_id: str) -> set[str]:
+    """Which detectors raised at least one alert for this run_id.
+
+    All detectors in a cell share one run_id and one scratch file, so "any alert
+    for the run" says nothing about a specific detector; attribute by the
+    alert's own ``detector`` field.
+    """
+    found: set[str] = set()
+    if not alerts_path.exists():
+        return found
+    needle = f'"run_id":"{run_id}"'
+    with open(alerts_path, "r", encoding="utf-8") as stream:
+        for line in stream:
+            if needle in line:
+                try:
+                    found.add(json.loads(line)["detector"])
+                except (ValueError, KeyError):
+                    pass
+    return found
+
+
 def run_timing_cell(
     *, technique: str, interval: int, trial: int, detectors: list[str],
     evasion_path: Path, alerts_scratch: Path, run_dir: Path,
@@ -109,7 +131,7 @@ def run_timing_cell(
         remaining = (interval + 15 if "baseline_diff" in session.started else 20) - hold_seconds
         time.sleep(max(1, remaining))
 
-    detected = _any_alert_for_run(alerts_scratch, run_id)
+    alerting = _detectors_alerting(alerts_scratch, run_id)
     for detector in session.started:
         append_jsonl(evasion_path, {
             "record_type": "evasion_result",
@@ -119,12 +141,12 @@ def run_timing_cell(
             "detector": detector,
             "technique": technique,
             "evasion_label": "timing",
-            "detected": detected,
+            "detected": detector in alerting,
             "metadata": {"hold_seconds": hold_seconds, "scan_interval_seconds": interval},
             "event_time_epoch_ns": event_ts,
         })
     log(f"[D timing i={interval}] {technique} trial {trial}: held {hold_seconds}s, "
-        f"still_detected={detected} ({session.started})")
+        f"still_detected={sorted(alerting)} of {session.started}")
 
 
 def run_path_cell(
@@ -165,7 +187,7 @@ def run_path_cell(
     if event_ts is None:
         return
 
-    detected = _any_alert_for_run(alerts_scratch, run_id)
+    alerting = _detectors_alerting(alerts_scratch, run_id)
     for detector in session.started:
         append_jsonl(evasion_path, {
             "record_type": "evasion_result",
@@ -175,10 +197,10 @@ def run_path_cell(
             "detector": detector,
             "technique": technique,
             "evasion_label": "path",
-            "detected": detected,
+            "detected": detector in alerting,
             "event_time_epoch_ns": event_ts,
         })
-    log(f"[D path] {technique} trial {trial}: still_detected={detected} ({session.started})")
+    log(f"[D path] {technique} trial {trial}: still_detected={sorted(alerting)} of {session.started}")
 
 
 def main(argv: list[str] | None = None) -> int:

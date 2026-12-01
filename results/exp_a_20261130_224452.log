@@ -1,0 +1,361 @@
+[exp] [A interval=5] cron trial 0: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] cron trial 0: 3 alert(s) for plant_event_id=plant-5dbcc0f5-f120-4124-89ac-5b788a56d78d
+[exp] [A interval=5] cron trial 1: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] cron trial 1: 3 alert(s) for plant_event_id=plant-bbecda6a-a6b5-427e-917c-c03bf571ac57
+[exp] [A interval=5] cron trial 2: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] cron trial 2: 3 alert(s) for plant_event_id=plant-2256a5a0-cb7a-48a6-b558-2792a0ebdae6
+[exp] [A interval=5] cron trial 3: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] cron trial 3: 3 alert(s) for plant_event_id=plant-3d1a8dbc-d153-463b-82c8-851687b0e26b
+[exp] [A interval=5] cron trial 4: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] cron trial 4: 3 alert(s) for plant_event_id=plant-91786240-4913-42e1-9bb5-b883427d1de5
+[exp] [A interval=5] cron trial 5: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] cron trial 5: 3 alert(s) for plant_event_id=plant-44bb13cd-21d8-4ae3-a9d4-4fdf1fe28c28
+[exp] [A interval=5] cron trial 6: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] cron trial 6: 3 alert(s) for plant_event_id=plant-b499c63c-d84a-45a5-aa19-71e842c1740b
+[exp] [A interval=5] cron trial 7: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] cron trial 7: 3 alert(s) for plant_event_id=plant-afa2762b-45bf-49ef-8c24-fb592b76cbdc
+[exp] [A interval=5] cron trial 8: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] cron trial 8: 3 alert(s) for plant_event_id=plant-7df337e8-4666-47b4-a1ce-3cd5b61d15ab
+[exp] [A interval=5] cron trial 9: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] cron trial 9: 3 alert(s) for plant_event_id=plant-0e55ad18-d355-497f-99ae-e0573f82038d
+[exp] [A interval=5] systemd_user trial 0: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] systemd_user trial 0: 7 alert(s) for plant_event_id=plant-9740620f-380a-4380-9876-aa140dff6995
+[exp] [A interval=5] systemd_user trial 1: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] systemd_user trial 1: 7 alert(s) for plant_event_id=plant-b5ac3ced-afdc-4fb0-980b-f1b5a38aaf39
+[exp] [A interval=5] systemd_user trial 2: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] systemd_user trial 2: 7 alert(s) for plant_event_id=plant-c30f41ad-1503-4c9a-ac5b-49567c55b55d
+[exp] [A interval=5] systemd_user trial 3: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] systemd_user trial 3: 7 alert(s) for plant_event_id=plant-50d92da2-3991-44f1-825a-b3a4269beecb
+[exp] [A interval=5] systemd_user trial 4: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] systemd_user trial 4: 8 alert(s) for plant_event_id=plant-e4e56032-fdcb-4bc1-97b6-3ba2f3fdb86c
+[exp] [A interval=5] systemd_user trial 5: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] systemd_user trial 5: 8 alert(s) for plant_event_id=plant-a690a4af-1986-4d85-b959-36815bd6c3f7
+[exp] [A interval=5] systemd_user trial 6: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] systemd_user trial 6: 8 alert(s) for plant_event_id=plant-0f720e11-32b7-4ea1-bcd7-bcefedaf4550
+[exp] [A interval=5] systemd_user trial 7: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] systemd_user trial 7: 8 alert(s) for plant_event_id=plant-0f7ebd54-ecd9-4465-b9d8-8ca4dde13ffb
+[exp] [A interval=5] systemd_user trial 8: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] systemd_user trial 8: 7 alert(s) for plant_event_id=plant-08a44f86-3144-4bd0-9fc5-7df2279741ac
+[exp] [A interval=5] systemd_user trial 9: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] systemd_user trial 9: 7 alert(s) for plant_event_id=plant-7b4224ec-3fc4-4f92-914c-5eba1f9befa8
+[exp] [A interval=5] shell_rc trial 0: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] shell_rc trial 0: 5 alert(s) for plant_event_id=plant-fa99018a-d7bd-45be-bd8f-1e55bb7d7cc3
+[exp] [A interval=5] shell_rc trial 1: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] shell_rc trial 1: 5 alert(s) for plant_event_id=plant-75e1685f-58c7-4e44-b8cc-28d7d6debab1
+[exp] [A interval=5] shell_rc trial 2: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] shell_rc trial 2: 5 alert(s) for plant_event_id=plant-964a123d-a0e1-47b6-8b38-960da671755e
+[exp] [A interval=5] shell_rc trial 3: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] shell_rc trial 3: 5 alert(s) for plant_event_id=plant-afc7c8c4-3937-4aa4-93e1-9bcd98f602d9
+[exp] [A interval=5] shell_rc trial 4: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] shell_rc trial 4: 5 alert(s) for plant_event_id=plant-8fdef995-789c-4531-a4c7-2baa5563f7cc
+[exp] [A interval=5] shell_rc trial 5: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] shell_rc trial 5: 5 alert(s) for plant_event_id=plant-60b53fd1-5a21-4e9c-b514-01f772d80ce7
+[exp] [A interval=5] shell_rc trial 6: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] shell_rc trial 6: 5 alert(s) for plant_event_id=plant-996e2615-947d-460f-87f3-cd897c3b3582
+[exp] [A interval=5] shell_rc trial 7: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] shell_rc trial 7: 5 alert(s) for plant_event_id=plant-f101dde3-5b40-472a-915a-8d36a4fdf5ad
+[exp] [A interval=5] shell_rc trial 8: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] shell_rc trial 8: 5 alert(s) for plant_event_id=plant-a8127684-26a1-42f8-84b4-006a96d20b5a
+[exp] [A interval=5] shell_rc trial 9: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] shell_rc trial 9: 5 alert(s) for plant_event_id=plant-57a84819-3275-47f1-9350-87cd4da9ba61
+[exp] [A interval=5] ssh_authorized_keys trial 0: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ssh_authorized_keys trial 0: 5 alert(s) for plant_event_id=plant-2846a855-879d-45b3-be05-b4b0618a7358
+[exp] [A interval=5] ssh_authorized_keys trial 1: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ssh_authorized_keys trial 1: 5 alert(s) for plant_event_id=plant-26ee5e57-74af-47ff-8906-c82c28bede4a
+[exp] [A interval=5] ssh_authorized_keys trial 2: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ssh_authorized_keys trial 2: 5 alert(s) for plant_event_id=plant-50662438-2067-4527-aa0d-40aec41add11
+[exp] [A interval=5] ssh_authorized_keys trial 3: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ssh_authorized_keys trial 3: 5 alert(s) for plant_event_id=plant-891895d2-7de1-4dd1-97a5-9b1af79b7661
+[exp] [A interval=5] ssh_authorized_keys trial 4: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ssh_authorized_keys trial 4: 5 alert(s) for plant_event_id=plant-8e26210f-020a-4016-b359-5ca945cb71c7
+[exp] [A interval=5] ssh_authorized_keys trial 5: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ssh_authorized_keys trial 5: 5 alert(s) for plant_event_id=plant-77a1043b-6814-4289-937b-807ad2091692
+[exp] [A interval=5] ssh_authorized_keys trial 6: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ssh_authorized_keys trial 6: 5 alert(s) for plant_event_id=plant-6fa3b5d8-c145-4bb2-a5ae-b2c685210b54
+[exp] [A interval=5] ssh_authorized_keys trial 7: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ssh_authorized_keys trial 7: 5 alert(s) for plant_event_id=plant-c12e533b-1f00-4f7c-a79a-83384915bee6
+[exp] [A interval=5] ssh_authorized_keys trial 8: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ssh_authorized_keys trial 8: 5 alert(s) for plant_event_id=plant-affba5e7-e3a9-4c47-b5de-688cd66a45d9
+[exp] [A interval=5] ssh_authorized_keys trial 9: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ssh_authorized_keys trial 9: 5 alert(s) for plant_event_id=plant-99c15f4f-f8d5-40ff-82a4-c208fb77e522
+[exp] [A interval=5] xdg_autostart trial 0: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] xdg_autostart trial 0: 3 alert(s) for plant_event_id=plant-ddead63e-052d-4181-b04a-d1d0a5f0475e
+[exp] [A interval=5] xdg_autostart trial 1: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] xdg_autostart trial 1: 3 alert(s) for plant_event_id=plant-b3af62c4-8285-4f6e-be4b-d706c6e0b9eb
+[exp] [A interval=5] xdg_autostart trial 2: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] xdg_autostart trial 2: 3 alert(s) for plant_event_id=plant-1fba4e3c-8d41-4882-b8bd-2599c4c49a84
+[exp] [A interval=5] xdg_autostart trial 3: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] xdg_autostart trial 3: 3 alert(s) for plant_event_id=plant-68b6010b-df75-4e57-bb3f-0a7223fac740
+[exp] [A interval=5] xdg_autostart trial 4: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] xdg_autostart trial 4: 3 alert(s) for plant_event_id=plant-7ce2f739-fb3c-40a0-b9b2-f3bd46efec88
+[exp] [A interval=5] xdg_autostart trial 5: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] xdg_autostart trial 5: 3 alert(s) for plant_event_id=plant-7b466a3f-5abb-47d4-9afe-36581f78f508
+[exp] [A interval=5] xdg_autostart trial 6: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] xdg_autostart trial 6: 3 alert(s) for plant_event_id=plant-c80e8271-3a2d-461f-8630-c0b8c3c424f2
+[exp] [A interval=5] xdg_autostart trial 7: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] xdg_autostart trial 7: 3 alert(s) for plant_event_id=plant-c0b2871e-48bc-4622-9768-b0413f260861
+[exp] [A interval=5] xdg_autostart trial 8: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] xdg_autostart trial 8: 3 alert(s) for plant_event_id=plant-45036837-1894-430a-beec-edfc6daf2d70
+[exp] [A interval=5] xdg_autostart trial 9: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] xdg_autostart trial 9: 3 alert(s) for plant_event_id=plant-fcafe86f-2f6a-4320-a9f9-f249d2717428
+[exp] [A interval=5] ld_preload trial 0: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ld_preload trial 0: 3 alert(s) for plant_event_id=plant-fb7d2263-f11f-4dea-b10e-7bb784accb2c
+[exp] [A interval=5] ld_preload trial 1: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ld_preload trial 1: 3 alert(s) for plant_event_id=plant-cfad4ca2-cf21-4bb4-84f0-fa0f1422c509
+[exp] [A interval=5] ld_preload trial 2: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ld_preload trial 2: 3 alert(s) for plant_event_id=plant-10c21986-fbc8-4eba-bce7-185792c82289
+[exp] [A interval=5] ld_preload trial 3: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ld_preload trial 3: 3 alert(s) for plant_event_id=plant-1930d061-fe46-4181-bfc8-fa0b80c90a7b
+[exp] [A interval=5] ld_preload trial 4: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ld_preload trial 4: 3 alert(s) for plant_event_id=plant-e7481439-9105-40af-8309-1f9fd3b352c4
+[exp] [A interval=5] ld_preload trial 5: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ld_preload trial 5: 3 alert(s) for plant_event_id=plant-bfb4222d-177f-4952-990b-7345b88ac94b
+[exp] [A interval=5] ld_preload trial 6: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ld_preload trial 6: 3 alert(s) for plant_event_id=plant-02169bbe-cf8d-4ac1-b2f6-4081b0437255
+[exp] [A interval=5] ld_preload trial 7: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ld_preload trial 7: 3 alert(s) for plant_event_id=plant-823e108d-1ece-4786-b835-c85d4d013a0b
+[exp] [A interval=5] ld_preload trial 8: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ld_preload trial 8: 3 alert(s) for plant_event_id=plant-f260b6ae-53bf-45e6-89f8-bd1d1b86cd48
+[exp] [A interval=5] ld_preload trial 9: planted, waiting up to 20s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=5] ld_preload trial 9: 3 alert(s) for plant_event_id=plant-3a1fae52-4616-4cde-b016-f26bd3b3b486
+[exp] [A interval=30] cron trial 0: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] cron trial 0: 3 alert(s) for plant_event_id=plant-b2a706e7-81ee-4999-963c-be176f5574c7
+[exp] [A interval=30] cron trial 1: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] cron trial 1: 3 alert(s) for plant_event_id=plant-387904b0-f31f-4e8c-886c-3958b8dada16
+[exp] [A interval=30] cron trial 2: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] cron trial 2: 3 alert(s) for plant_event_id=plant-aa18da33-77ac-422f-96c6-9ecbfbe94a9c
+[exp] [A interval=30] cron trial 3: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] cron trial 3: 3 alert(s) for plant_event_id=plant-2150bc38-2bdb-4d2e-80fa-3b204075bda0
+[exp] [A interval=30] cron trial 4: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] cron trial 4: 3 alert(s) for plant_event_id=plant-5dd84e99-8987-464a-b175-9bd3d7ec4684
+[exp] [A interval=30] cron trial 5: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] cron trial 5: 3 alert(s) for plant_event_id=plant-a8e8dca3-fffe-4e37-b202-bb58cd9aae8e
+[exp] [A interval=30] cron trial 6: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] cron trial 6: 3 alert(s) for plant_event_id=plant-97e7eab7-1f49-4dd5-996c-ab88749493f8
+[exp] [A interval=30] cron trial 7: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] cron trial 7: 3 alert(s) for plant_event_id=plant-41a5afe8-885f-494b-8f5e-609e7544ca18
+[exp] [A interval=30] cron trial 8: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] cron trial 8: 3 alert(s) for plant_event_id=plant-d381d86a-d985-44b2-8244-6cec89e0d207
+[exp] [A interval=30] cron trial 9: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] cron trial 9: 3 alert(s) for plant_event_id=plant-cf49334d-9721-4889-92f4-81b3aeee729d
+[exp] [A interval=30] systemd_user trial 0: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] systemd_user trial 0: 8 alert(s) for plant_event_id=plant-df5d6d00-d51e-46ac-91e7-9ca811e63a24
+[exp] [A interval=30] systemd_user trial 1: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] systemd_user trial 1: 7 alert(s) for plant_event_id=plant-9610de7c-23b4-4ddb-a48e-2f78da4c3d41
+[exp] [A interval=30] systemd_user trial 2: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] systemd_user trial 2: 8 alert(s) for plant_event_id=plant-c2fbd5cb-9799-40f6-baec-f7cc648c56f5
+[exp] [A interval=30] systemd_user trial 3: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] systemd_user trial 3: 8 alert(s) for plant_event_id=plant-8679a750-ce85-4cb8-ac9e-cc4a922dd634
+[exp] [A interval=30] systemd_user trial 4: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] systemd_user trial 4: 7 alert(s) for plant_event_id=plant-dc82dc32-5369-4faf-bbfd-ab13b9989958
+[exp] [A interval=30] systemd_user trial 5: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] systemd_user trial 5: 8 alert(s) for plant_event_id=plant-b8d36997-aaa8-4ab4-ab7a-4e6fc60945f6
+[exp] [A interval=30] systemd_user trial 6: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] systemd_user trial 6: 7 alert(s) for plant_event_id=plant-052aa5e8-7eda-4175-92d2-f9ab00dfae86
+[exp] [A interval=30] systemd_user trial 7: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] systemd_user trial 7: 7 alert(s) for plant_event_id=plant-c535bd0c-3f0e-4713-9420-c8a2394d941f
+[exp] [A interval=30] systemd_user trial 8: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] systemd_user trial 8: 8 alert(s) for plant_event_id=plant-bf1e47a3-3e90-4c9f-9fe3-8589b56c5d3c
+[exp] [A interval=30] systemd_user trial 9: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] systemd_user trial 9: 8 alert(s) for plant_event_id=plant-c3687662-fc8a-4be8-b617-05b3a036416a
+[exp] [A interval=30] shell_rc trial 0: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] shell_rc trial 0: 5 alert(s) for plant_event_id=plant-2bff454a-b68b-4c8b-ad1b-22264d01c90e
+[exp] [A interval=30] shell_rc trial 1: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] shell_rc trial 1: 5 alert(s) for plant_event_id=plant-21ec56d9-2c7d-4e0d-b824-e7c2040c7526
+[exp] [A interval=30] shell_rc trial 2: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] shell_rc trial 2: 5 alert(s) for plant_event_id=plant-c563c343-de40-4507-972c-f0e3d9af1b83
+[exp] [A interval=30] shell_rc trial 3: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] shell_rc trial 3: 5 alert(s) for plant_event_id=plant-9cc40c32-7911-46e7-b57a-4658407baea4
+[exp] [A interval=30] shell_rc trial 4: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] shell_rc trial 4: 5 alert(s) for plant_event_id=plant-4fded66b-a035-43b6-93f0-2176543a1572
+[exp] [A interval=30] shell_rc trial 5: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] shell_rc trial 5: 5 alert(s) for plant_event_id=plant-d18faf0e-990a-44e4-8de9-69bd761fffb8
+[exp] [A interval=30] shell_rc trial 6: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] shell_rc trial 6: 5 alert(s) for plant_event_id=plant-4a9ed13d-6681-45c1-8d8c-463e67ecff4b
+[exp] [A interval=30] shell_rc trial 7: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] shell_rc trial 7: 5 alert(s) for plant_event_id=plant-e1068c39-6ed9-40c4-9056-b25e9f9af40a
+[exp] [A interval=30] shell_rc trial 8: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] shell_rc trial 8: 5 alert(s) for plant_event_id=plant-f6f713d4-cd16-41b8-8183-8ff673bd2ec1
+[exp] [A interval=30] shell_rc trial 9: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] shell_rc trial 9: 5 alert(s) for plant_event_id=plant-8a494ff2-f358-4ee5-be0a-3d5238b37685
+[exp] [A interval=30] ssh_authorized_keys trial 0: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ssh_authorized_keys trial 0: 5 alert(s) for plant_event_id=plant-c6c1160e-f945-4986-bc0f-d74f623bbd9c
+[exp] [A interval=30] ssh_authorized_keys trial 1: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ssh_authorized_keys trial 1: 5 alert(s) for plant_event_id=plant-f20cdab4-d725-4e88-960f-136322b8dcfc
+[exp] [A interval=30] ssh_authorized_keys trial 2: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ssh_authorized_keys trial 2: 5 alert(s) for plant_event_id=plant-5726fc34-d365-4b69-b745-4aaafc1c63c2
+[exp] [A interval=30] ssh_authorized_keys trial 3: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ssh_authorized_keys trial 3: 5 alert(s) for plant_event_id=plant-1264644e-ae27-4919-bded-edecc3496450
+[exp] [A interval=30] ssh_authorized_keys trial 4: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ssh_authorized_keys trial 4: 5 alert(s) for plant_event_id=plant-b6c361ba-6b8c-453f-93e1-c0b0ff862d8a
+[exp] [A interval=30] ssh_authorized_keys trial 5: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ssh_authorized_keys trial 5: 5 alert(s) for plant_event_id=plant-58b4a8fb-323a-4361-9d78-a1ee60b8b9aa
+[exp] [A interval=30] ssh_authorized_keys trial 6: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ssh_authorized_keys trial 6: 5 alert(s) for plant_event_id=plant-9ec81ce4-ef84-4678-bc87-b8ad0c86b8eb
+[exp] [A interval=30] ssh_authorized_keys trial 7: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ssh_authorized_keys trial 7: 5 alert(s) for plant_event_id=plant-d6a86225-4fe1-47ca-9590-3c030ff5ecde
+[exp] [A interval=30] ssh_authorized_keys trial 8: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ssh_authorized_keys trial 8: 5 alert(s) for plant_event_id=plant-a19d763a-000d-4758-a6ad-09c5dd70ec68
+[exp] [A interval=30] ssh_authorized_keys trial 9: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ssh_authorized_keys trial 9: 5 alert(s) for plant_event_id=plant-fd36b012-b22d-4b4f-b6b5-7e46ed5b8ad5
+[exp] [A interval=30] xdg_autostart trial 0: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] xdg_autostart trial 0: 3 alert(s) for plant_event_id=plant-a74b5e3b-17dd-42cb-a328-364d987ed7cf
+[exp] [A interval=30] xdg_autostart trial 1: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] xdg_autostart trial 1: 3 alert(s) for plant_event_id=plant-b5e3bcd4-50fc-47e1-9e04-a9a33c4f3c38
+[exp] [A interval=30] xdg_autostart trial 2: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] xdg_autostart trial 2: 3 alert(s) for plant_event_id=plant-972df01f-497b-4392-aea7-72e228a4b188
+[exp] [A interval=30] xdg_autostart trial 3: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] xdg_autostart trial 3: 3 alert(s) for plant_event_id=plant-6b3eed95-0014-446d-a863-07f3cd805e98
+[exp] [A interval=30] xdg_autostart trial 4: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] xdg_autostart trial 4: 3 alert(s) for plant_event_id=plant-dafc7c5a-d8c4-4805-a135-d0cfcbc9c471
+[exp] [A interval=30] xdg_autostart trial 5: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] xdg_autostart trial 5: 3 alert(s) for plant_event_id=plant-938be675-6bb8-4a2d-8966-a397e702f55e
+[exp] [A interval=30] xdg_autostart trial 6: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] xdg_autostart trial 6: 3 alert(s) for plant_event_id=plant-9dc64274-8601-4bfb-ad6f-d092083ed3da
+[exp] [A interval=30] xdg_autostart trial 7: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] xdg_autostart trial 7: 3 alert(s) for plant_event_id=plant-8d6af0a6-1d39-4aad-8d99-4bada1d708bd
+[exp] [A interval=30] xdg_autostart trial 8: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] xdg_autostart trial 8: 3 alert(s) for plant_event_id=plant-ab537213-ae5e-46f8-a14d-9321ab60668e
+[exp] [A interval=30] xdg_autostart trial 9: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] xdg_autostart trial 9: 3 alert(s) for plant_event_id=plant-617aa1ea-85bc-456a-aa27-6329da2c2e88
+[exp] [A interval=30] ld_preload trial 0: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ld_preload trial 0: 3 alert(s) for plant_event_id=plant-f55966e6-c1f0-4095-9df2-52ba5aa89e8a
+[exp] [A interval=30] ld_preload trial 1: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ld_preload trial 1: 3 alert(s) for plant_event_id=plant-737131f2-0146-4bc4-a281-338adf58c87f
+[exp] [A interval=30] ld_preload trial 2: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ld_preload trial 2: 3 alert(s) for plant_event_id=plant-6b0b5233-be12-4e8f-abfc-c76043e20557
+[exp] [A interval=30] ld_preload trial 3: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ld_preload trial 3: 3 alert(s) for plant_event_id=plant-515c7568-99a7-4341-8462-ac1c78ed47e4
+[exp] [A interval=30] ld_preload trial 4: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ld_preload trial 4: 3 alert(s) for plant_event_id=plant-b5ce79f0-69b1-4b64-a6d6-77f99b68ea07
+[exp] [A interval=30] ld_preload trial 5: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ld_preload trial 5: 3 alert(s) for plant_event_id=plant-ca0378dc-d712-4ccf-b0eb-09a6c2c44ef1
+[exp] [A interval=30] ld_preload trial 6: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ld_preload trial 6: 3 alert(s) for plant_event_id=plant-b5c1d53a-6e3b-4997-a622-a3641a76daa8
+[exp] [A interval=30] ld_preload trial 7: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ld_preload trial 7: 3 alert(s) for plant_event_id=plant-5f7ce005-1ba8-4057-a817-dbe9254435d7
+[exp] [A interval=30] ld_preload trial 8: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ld_preload trial 8: 3 alert(s) for plant_event_id=plant-812314f5-a7ff-4eeb-b1be-9d514ad06a7a
+[exp] [A interval=30] ld_preload trial 9: planted, waiting up to 45s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=30] ld_preload trial 9: 3 alert(s) for plant_event_id=plant-368f6512-2b31-4911-8a8d-6faed299714d
+[exp] [A interval=60] cron trial 0: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] cron trial 0: 3 alert(s) for plant_event_id=plant-5ee06790-0c34-49a6-bf1f-dc8bf4ddef5f
+[exp] [A interval=60] cron trial 1: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] cron trial 1: 3 alert(s) for plant_event_id=plant-cef96ef6-4889-494f-a60f-24f56ed86c36
+[exp] [A interval=60] cron trial 2: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] cron trial 2: 3 alert(s) for plant_event_id=plant-aa69d79a-8fc3-4827-a019-f9bda9ecef43
+[exp] [A interval=60] cron trial 3: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] cron trial 3: 3 alert(s) for plant_event_id=plant-abaa263a-0019-4262-ac01-f4693d863f32
+[exp] [A interval=60] cron trial 4: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] cron trial 4: 3 alert(s) for plant_event_id=plant-ec5cf8ee-204c-4fe6-98be-483969ed1cb7
+[exp] [A interval=60] cron trial 5: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] cron trial 5: 3 alert(s) for plant_event_id=plant-c8b23a6d-f18c-4054-9eea-44c2a0c668a9
+[exp] [A interval=60] cron trial 6: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] cron trial 6: 3 alert(s) for plant_event_id=plant-dcd46575-d7e4-42ba-a52a-83d463f98b00
+[exp] [A interval=60] cron trial 7: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] cron trial 7: 3 alert(s) for plant_event_id=plant-155fa04c-746f-44b8-ba4f-8d9f80bef531
+[exp] [A interval=60] cron trial 8: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] cron trial 8: 3 alert(s) for plant_event_id=plant-54234b0d-dd40-439d-93dd-58aab346eaa8
+[exp] [A interval=60] cron trial 9: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] cron trial 9: 3 alert(s) for plant_event_id=plant-17c32729-07a1-436a-95e5-a9eb57e6030d
+[exp] [A interval=60] systemd_user trial 0: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] systemd_user trial 0: 8 alert(s) for plant_event_id=plant-e237b8c4-3da4-437f-b0c6-ca1d821580c7
+[exp] [A interval=60] systemd_user trial 1: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] systemd_user trial 1: 7 alert(s) for plant_event_id=plant-d699e0fb-62ea-4d37-8914-61b36e88f6c8
+[exp] [A interval=60] systemd_user trial 2: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] systemd_user trial 2: 8 alert(s) for plant_event_id=plant-a490495b-47b7-4a8c-adc3-8edd614f09c3
+[exp] [A interval=60] systemd_user trial 3: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] systemd_user trial 3: 8 alert(s) for plant_event_id=plant-2e9f6b28-65a9-427d-936c-f536a0436b50
+[exp] [A interval=60] systemd_user trial 4: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] systemd_user trial 4: 7 alert(s) for plant_event_id=plant-a1cd860d-062c-4c65-9697-0d577eed6b7b
+[exp] [A interval=60] systemd_user trial 5: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] systemd_user trial 5: 7 alert(s) for plant_event_id=plant-50cac1ce-f5cb-48cb-951a-290fbf92ff09
+[exp] [A interval=60] systemd_user trial 6: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] systemd_user trial 6: 7 alert(s) for plant_event_id=plant-f38f2680-8ef9-4d9c-aca2-8e870cf6b4f7
+[exp] [A interval=60] systemd_user trial 7: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] systemd_user trial 7: 8 alert(s) for plant_event_id=plant-8fea73d1-5340-4c49-a199-e083f44bdd66
+[exp] [A interval=60] systemd_user trial 8: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] systemd_user trial 8: 8 alert(s) for plant_event_id=plant-ee54e874-484a-4b97-bc5f-d8bfa9e24664
+[exp] [A interval=60] systemd_user trial 9: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] systemd_user trial 9: 8 alert(s) for plant_event_id=plant-aac64d96-be19-4570-9827-46633257750d
+[exp] [A interval=60] shell_rc trial 0: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] shell_rc trial 0: 5 alert(s) for plant_event_id=plant-31883a81-97d5-4c76-8067-326a65a4cce1
+[exp] [A interval=60] shell_rc trial 1: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] shell_rc trial 1: 5 alert(s) for plant_event_id=plant-4a9875e8-1ab6-401c-995d-36d9d609cac6
+[exp] [A interval=60] shell_rc trial 2: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] shell_rc trial 2: 5 alert(s) for plant_event_id=plant-5cdc1a7d-1fff-49b0-afd4-4105b47082c7
+[exp] [A interval=60] shell_rc trial 3: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] shell_rc trial 3: 5 alert(s) for plant_event_id=plant-82e3817e-de68-48e3-8acc-161361b3f07a
+[exp] [A interval=60] shell_rc trial 4: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] shell_rc trial 4: 5 alert(s) for plant_event_id=plant-b0dd673c-d18c-4f42-9bf8-13874c0db656
+[exp] [A interval=60] shell_rc trial 5: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] shell_rc trial 5: 5 alert(s) for plant_event_id=plant-68d0d212-b619-430e-a8b4-5dc731b6e0bc
+[exp] [A interval=60] shell_rc trial 6: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] shell_rc trial 6: 5 alert(s) for plant_event_id=plant-7a6f11ca-9af1-4cc5-a0a1-0cdda40d3674
+[exp] [A interval=60] shell_rc trial 7: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] shell_rc trial 7: 5 alert(s) for plant_event_id=plant-db54e4a0-f397-4d94-90a2-8f7953ac8614
+[exp] [A interval=60] shell_rc trial 8: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] shell_rc trial 8: 5 alert(s) for plant_event_id=plant-b2f7eb9d-3a88-4d4f-9aea-cd15f8d575bb
+[exp] [A interval=60] shell_rc trial 9: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] shell_rc trial 9: 5 alert(s) for plant_event_id=plant-de6c5492-fa63-4a0c-a8a9-b94d36fa1657
+[exp] [A interval=60] ssh_authorized_keys trial 0: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ssh_authorized_keys trial 0: 5 alert(s) for plant_event_id=plant-6fbf1f52-2de9-4502-9ad5-088c405db6be
+[exp] [A interval=60] ssh_authorized_keys trial 1: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ssh_authorized_keys trial 1: 5 alert(s) for plant_event_id=plant-d3c03606-4eb9-46a9-adcc-f18bb0717c63
+[exp] [A interval=60] ssh_authorized_keys trial 2: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ssh_authorized_keys trial 2: 5 alert(s) for plant_event_id=plant-435fa2ee-08cd-44fe-8cce-0e1dc69774d8
+[exp] [A interval=60] ssh_authorized_keys trial 3: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ssh_authorized_keys trial 3: 5 alert(s) for plant_event_id=plant-48ac9587-fd6f-4fcd-b8fc-58d8a76c65a9
+[exp] [A interval=60] ssh_authorized_keys trial 4: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ssh_authorized_keys trial 4: 5 alert(s) for plant_event_id=plant-8f5bc078-c253-4e19-b3fa-7820ad0f28bc
+[exp] [A interval=60] ssh_authorized_keys trial 5: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ssh_authorized_keys trial 5: 5 alert(s) for plant_event_id=plant-7998de2e-b3f8-4705-b298-885fe4c41ef0
+[exp] [A interval=60] ssh_authorized_keys trial 6: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ssh_authorized_keys trial 6: 5 alert(s) for plant_event_id=plant-1d579fbd-bd66-472a-8e95-7ec0cf149a77
+[exp] [A interval=60] ssh_authorized_keys trial 7: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ssh_authorized_keys trial 7: 5 alert(s) for plant_event_id=plant-796e17fb-40e2-49a5-aaae-754af1e326aa
+[exp] [A interval=60] ssh_authorized_keys trial 8: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ssh_authorized_keys trial 8: 5 alert(s) for plant_event_id=plant-70292a39-b1ca-4ef4-91c5-fb0b769c4cd6
+[exp] [A interval=60] ssh_authorized_keys trial 9: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ssh_authorized_keys trial 9: 5 alert(s) for plant_event_id=plant-b6f434f9-f7a6-4df4-b51b-0087c6e4f60a
+[exp] [A interval=60] xdg_autostart trial 0: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] xdg_autostart trial 0: 3 alert(s) for plant_event_id=plant-15b25d41-f7f2-4ccd-bfef-3dc3212750d4
+[exp] [A interval=60] xdg_autostart trial 1: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] xdg_autostart trial 1: 3 alert(s) for plant_event_id=plant-05c7ff02-be69-4754-9bdd-c56832b31be5
+[exp] [A interval=60] xdg_autostart trial 2: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] xdg_autostart trial 2: 3 alert(s) for plant_event_id=plant-fd8af735-f8e2-498b-bccd-023b4f59209a
+[exp] [A interval=60] xdg_autostart trial 3: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] xdg_autostart trial 3: 3 alert(s) for plant_event_id=plant-f2e2a74e-8e1f-40dc-8e97-b7eac018ced7
+[exp] [A interval=60] xdg_autostart trial 4: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] xdg_autostart trial 4: 3 alert(s) for plant_event_id=plant-ca444d74-003a-4e80-9f46-4f40057bc1e1
+[exp] [A interval=60] xdg_autostart trial 5: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] xdg_autostart trial 5: 3 alert(s) for plant_event_id=plant-c8da91e8-f008-49a2-b616-cecc23951c8c
+[exp] [A interval=60] xdg_autostart trial 6: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] xdg_autostart trial 6: 3 alert(s) for plant_event_id=plant-c7c70866-20a0-4688-ad77-1b494d58a69e
+[exp] [A interval=60] xdg_autostart trial 7: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] xdg_autostart trial 7: 3 alert(s) for plant_event_id=plant-cf7ec6ff-7add-443c-8ceb-32c77822d8d0
+[exp] [A interval=60] xdg_autostart trial 8: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] xdg_autostart trial 8: 3 alert(s) for plant_event_id=plant-1b1c82e7-6b9d-4531-bf31-89ff72e6be9d
+[exp] [A interval=60] xdg_autostart trial 9: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] xdg_autostart trial 9: 3 alert(s) for plant_event_id=plant-4479ab00-5a9e-4011-b5cb-117f3c191f5e
+[exp] [A interval=60] ld_preload trial 0: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ld_preload trial 0: 3 alert(s) for plant_event_id=plant-4bc3622b-c3da-40a5-b56d-40ef2364f9a7
+[exp] [A interval=60] ld_preload trial 1: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ld_preload trial 1: 3 alert(s) for plant_event_id=plant-9adc86f2-db02-4f7f-b350-c414462816d5
+[exp] [A interval=60] ld_preload trial 2: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ld_preload trial 2: 3 alert(s) for plant_event_id=plant-ce8ab8fc-227b-4575-a8ac-f04e3bc4bf86
+[exp] [A interval=60] ld_preload trial 3: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ld_preload trial 3: 3 alert(s) for plant_event_id=plant-b07532f0-c5bb-4581-9ddd-4cadb5e30744
+[exp] [A interval=60] ld_preload trial 4: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ld_preload trial 4: 3 alert(s) for plant_event_id=plant-668b04db-5663-41e0-bcd5-482070bec6a7
+[exp] [A interval=60] ld_preload trial 5: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ld_preload trial 5: 3 alert(s) for plant_event_id=plant-65a57093-a54d-41a9-ac2a-3767d4bfc659
+[exp] [A interval=60] ld_preload trial 6: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ld_preload trial 6: 3 alert(s) for plant_event_id=plant-85533215-4430-4fc7-941e-32c93a4c73d0
+[exp] [A interval=60] ld_preload trial 7: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ld_preload trial 7: 3 alert(s) for plant_event_id=plant-885a738c-9511-4b3e-af82-befeb847b03b
+[exp] [A interval=60] ld_preload trial 8: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ld_preload trial 8: 3 alert(s) for plant_event_id=plant-345d5286-3d1e-43f5-973f-bc13a8f4e9ab
+[exp] [A interval=60] ld_preload trial 9: planted, waiting up to 75s for ['baseline_diff', 'inotify', 'auditd']
+[exp] [A interval=60] ld_preload trial 9: 3 alert(s) for plant_event_id=plant-fb01dbaa-edb1-430e-8166-6534e450e9e1
+[exp] done. plants: results/plants.jsonl  alerts: results/alerts.jsonl

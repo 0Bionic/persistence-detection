@@ -15,31 +15,58 @@
 <text x="70" y="64.0" text-anchor="end" font-size="11">1.00</text>
 <line class="axis" x1="80" x2="80" y1="60" y2="430"/>
 <line class="axis" x1="80" x2="970" y1="430" y2="430"/>
-<rect class="bar" x="95.8" y="430.0" width="67.2" height="0.0"/>
-<text x="129.4" y="424.0" text-anchor="middle" font-size="11">0.00</text>
-<text x="129.4" y="448.0" text-anchor="end" transform="rotate(-45 129.4 448.0)" font-size="11">auditd / cron</text>
-<rect class="bar" x="194.7" y="60.0" width="67.2" height="370.0"/>
-<text x="228.3" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="228.3" y="448.0" text-anchor="end" transform="rotate(-45 228.3 448.0)" font-size="11">auditd / ld_preload</text>
-<rect class="bar" x="293.6" y="60.0" width="67.2" height="370.0"/>
-<text x="327.2" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="327.2" y="448.0" text-anchor="end" transform="rotate(-45 327.2 448.0)" font-size="11">auditd / shell_rc</text>
-<rect class="bar" x="392.5" y="60.0" width="67.2" height="370.0"/>
-<text x="426.1" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="426.1" y="448.0" text-anchor="end" transform="rotate(-45 426.1 448.0)" font-size="11">baseline_diff / cron</text>
-<rect class="bar" x="491.4" y="60.0" width="67.2" height="370.0"/>
-<text x="525.0" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="525.0" y="448.0" text-anchor="end" transform="rotate(-45 525.0 448.0)" font-size="11">baseline_diff / ld_preload</text>
-<rect class="bar" x="590.3" y="60.0" width="67.2" height="370.0"/>
-<text x="623.9" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="623.9" y="448.0" text-anchor="end" transform="rotate(-45 623.9 448.0)" font-size="11">baseline_diff / shell_rc</text>
-<rect class="bar" x="689.2" y="60.0" width="67.2" height="370.0"/>
-<text x="722.8" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="722.8" y="448.0" text-anchor="end" transform="rotate(-45 722.8 448.0)" font-size="11">inotify / cron</text>
-<rect class="bar" x="788.0" y="60.0" width="67.2" height="370.0"/>
-<text x="821.7" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="821.7" y="448.0" text-anchor="end" transform="rotate(-45 821.7 448.0)" font-size="11">inotify / ld_preload</text>
-<rect class="bar" x="886.9" y="60.0" width="67.2" height="370.0"/>
-<text x="920.6" y="54.0" text-anchor="middle" font-size="11">1.00</text>
-<text x="920.6" y="448.0" text-anchor="end" transform="rotate(-45 920.6 448.0)" font-size="11">inotify / shell_rc</text>
+<rect class="bar" x="87.9" y="103.5" width="33.6" height="326.5"/>
+<text x="104.7" y="97.5" text-anchor="middle" font-size="11">0.88</text>
+<text x="104.7" y="448.0" text-anchor="end" transform="rotate(-45 104.7 448.0)" font-size="11">auditd / cron</text>
+<rect class="bar" x="137.4" y="60.0" width="33.6" height="370.0"/>
+<text x="154.2" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="154.2" y="448.0" text-anchor="end" transform="rotate(-45 154.2 448.0)" font-size="11">auditd / ld_preload</text>
+<rect class="bar" x="186.8" y="60.0" width="33.6" height="370.0"/>
+<text x="203.6" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="203.6" y="448.0" text-anchor="end" transform="rotate(-45 203.6 448.0)" font-size="11">auditd / shell_rc</text>
+<rect class="bar" x="236.2" y="60.0" width="33.6" height="370.0"/>
+<text x="253.1" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="253.1" y="448.0" text-anchor="end" transform="rotate(-45 253.1 448.0)" font-size="11">auditd / ssh_authorized_keys</text>
+<rect class="bar" x="285.7" y="60.0" width="33.6" height="370.0"/>
+<text x="302.5" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="302.5" y="448.0" text-anchor="end" transform="rotate(-45 302.5 448.0)" font-size="11">auditd / systemd_user</text>
+<rect class="bar" x="335.1" y="60.0" width="33.6" height="370.0"/>
+<text x="351.9" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="351.9" y="448.0" text-anchor="end" transform="rotate(-45 351.9 448.0)" font-size="11">auditd / xdg_autostart</text>
+<rect class="bar" x="384.6" y="60.0" width="33.6" height="370.0"/>
+<text x="401.4" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="401.4" y="448.0" text-anchor="end" transform="rotate(-45 401.4 448.0)" font-size="11">baseline_diff / cron</text>
+<rect class="bar" x="434.0" y="60.0" width="33.6" height="370.0"/>
+<text x="450.8" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="450.8" y="448.0" text-anchor="end" transform="rotate(-45 450.8 448.0)" font-size="11">baseline_diff / ld_preload</text>
+<rect class="bar" x="483.5" y="60.0" width="33.6" height="370.0"/>
+<text x="500.3" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="500.3" y="448.0" text-anchor="end" transform="rotate(-45 500.3 448.0)" font-size="11">baseline_diff / shell_rc</text>
+<rect class="bar" x="532.9" y="60.0" width="33.6" height="370.0"/>
+<text x="549.7" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="549.7" y="448.0" text-anchor="end" transform="rotate(-45 549.7 448.0)" font-size="11">baseline_diff / ssh_authorized_keys</text>
+<rect class="bar" x="582.4" y="60.0" width="33.6" height="370.0"/>
+<text x="599.2" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="599.2" y="448.0" text-anchor="end" transform="rotate(-45 599.2 448.0)" font-size="11">baseline_diff / systemd_user</text>
+<rect class="bar" x="631.8" y="60.0" width="33.6" height="370.0"/>
+<text x="648.6" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="648.6" y="448.0" text-anchor="end" transform="rotate(-45 648.6 448.0)" font-size="11">baseline_diff / xdg_autostart</text>
+<rect class="bar" x="681.2" y="60.0" width="33.6" height="370.0"/>
+<text x="698.1" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="698.1" y="448.0" text-anchor="end" transform="rotate(-45 698.1 448.0)" font-size="11">inotify / cron</text>
+<rect class="bar" x="730.7" y="60.0" width="33.6" height="370.0"/>
+<text x="747.5" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="747.5" y="448.0" text-anchor="end" transform="rotate(-45 747.5 448.0)" font-size="11">inotify / ld_preload</text>
+<rect class="bar" x="780.1" y="60.0" width="33.6" height="370.0"/>
+<text x="796.9" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="796.9" y="448.0" text-anchor="end" transform="rotate(-45 796.9 448.0)" font-size="11">inotify / shell_rc</text>
+<rect class="bar" x="829.6" y="60.0" width="33.6" height="370.0"/>
+<text x="846.4" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="846.4" y="448.0" text-anchor="end" transform="rotate(-45 846.4 448.0)" font-size="11">inotify / ssh_authorized_keys</text>
+<rect class="bar" x="879.0" y="60.0" width="33.6" height="370.0"/>
+<text x="895.8" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="895.8" y="448.0" text-anchor="end" transform="rotate(-45 895.8 448.0)" font-size="11">inotify / systemd_user</text>
+<rect class="bar" x="928.5" y="60.0" width="33.6" height="370.0"/>
+<text x="945.3" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="945.3" y="448.0" text-anchor="end" transform="rotate(-45 945.3 448.0)" font-size="11">inotify / xdg_autostart</text>
 </svg>

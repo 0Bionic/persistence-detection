@@ -1,0 +1,7 @@
+[exp] [C] baseline_diff idle: sampling pid(s)=[32220] for 60s
+[exp] [C] baseline_diff active: sampling pid(s)=[32222] for 60s
+[exp] [C] inotify idle: sampling pid(s)=[33393, 33394] for 60s
+[exp] [C] inotify active: sampling pid(s)=[33401, 33402] for 60s
+[exp] [C] auditd idle: sampling pid(s)=[34583, 34584] for 60s
+[exp] [C] auditd active: sampling pid(s)=[34609, 34610] for 60s
+[exp] done. resources: results/resources.csv

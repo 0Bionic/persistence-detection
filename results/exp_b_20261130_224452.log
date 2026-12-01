@@ -1,0 +1,62 @@
+[exp] [B] iteration 0: watching ['cron', 'systemd_user', 'shell_rc', 'ssh_authorized_keys', 'xdg_autostart', 'ld_preload'] (18 detector process(es)), settle=40s
+[exp] [B] iteration 0: install_package window closed
+[exp] [B] iteration 0: edit_bashrc window closed
+[exp] [B] iteration 0: add_real_cron window closed
+[exp] note: ssh login did not complete (no passwordless key set up) — window still counted
+[exp] [B] iteration 0: ssh_login window closed
+[exp] [B] iteration 0: 12 alert(s), all classified false_positive
+[exp] [B] iteration 1: watching ['cron', 'systemd_user', 'shell_rc', 'ssh_authorized_keys', 'xdg_autostart', 'ld_preload'] (18 detector process(es)), settle=40s
+[exp] [B] iteration 1: install_package window closed
+[exp] [B] iteration 1: edit_bashrc window closed
+[exp] [B] iteration 1: add_real_cron window closed
+[exp] [B] iteration 1: ssh_login window closed
+[exp] [B] iteration 1: 12 alert(s), all classified false_positive
+[exp] [B] iteration 2: watching ['cron', 'systemd_user', 'shell_rc', 'ssh_authorized_keys', 'xdg_autostart', 'ld_preload'] (18 detector process(es)), settle=40s
+[exp] [B] iteration 2: install_package window closed
+[exp] [B] iteration 2: edit_bashrc window closed
+[exp] [B] iteration 2: add_real_cron window closed
+[exp] [B] iteration 2: ssh_login window closed
+[exp] [B] iteration 2: 12 alert(s), all classified false_positive
+[exp] [B] iteration 3: watching ['cron', 'systemd_user', 'shell_rc', 'ssh_authorized_keys', 'xdg_autostart', 'ld_preload'] (18 detector process(es)), settle=40s
+[exp] [B] iteration 3: install_package window closed
+[exp] [B] iteration 3: edit_bashrc window closed
+[exp] [B] iteration 3: add_real_cron window closed
+[exp] [B] iteration 3: ssh_login window closed
+[exp] [B] iteration 3: 12 alert(s), all classified false_positive
+[exp] [B] iteration 4: watching ['cron', 'systemd_user', 'shell_rc', 'ssh_authorized_keys', 'xdg_autostart', 'ld_preload'] (18 detector process(es)), settle=40s
+[exp] [B] iteration 4: install_package window closed
+[exp] [B] iteration 4: edit_bashrc window closed
+[exp] [B] iteration 4: add_real_cron window closed
+[exp] [B] iteration 4: ssh_login window closed
+[exp] [B] iteration 4: 12 alert(s), all classified false_positive
+[exp] [B] iteration 5: watching ['cron', 'systemd_user', 'shell_rc', 'ssh_authorized_keys', 'xdg_autostart', 'ld_preload'] (18 detector process(es)), settle=40s
+[exp] [B] iteration 5: install_package window closed
+[exp] [B] iteration 5: edit_bashrc window closed
+[exp] [B] iteration 5: add_real_cron window closed
+[exp] [B] iteration 5: ssh_login window closed
+[exp] [B] iteration 5: 12 alert(s), all classified false_positive
+[exp] [B] iteration 6: watching ['cron', 'systemd_user', 'shell_rc', 'ssh_authorized_keys', 'xdg_autostart', 'ld_preload'] (18 detector process(es)), settle=40s
+[exp] [B] iteration 6: install_package window closed
+[exp] [B] iteration 6: edit_bashrc window closed
+[exp] [B] iteration 6: add_real_cron window closed
+[exp] [B] iteration 6: ssh_login window closed
+[exp] [B] iteration 6: 12 alert(s), all classified false_positive
+[exp] [B] iteration 7: watching ['cron', 'systemd_user', 'shell_rc', 'ssh_authorized_keys', 'xdg_autostart', 'ld_preload'] (18 detector process(es)), settle=40s
+[exp] [B] iteration 7: install_package window closed
+[exp] [B] iteration 7: edit_bashrc window closed
+[exp] [B] iteration 7: add_real_cron window closed
+[exp] [B] iteration 7: ssh_login window closed
+[exp] [B] iteration 7: 12 alert(s), all classified false_positive
+[exp] [B] iteration 8: watching ['cron', 'systemd_user', 'shell_rc', 'ssh_authorized_keys', 'xdg_autostart', 'ld_preload'] (18 detector process(es)), settle=40s
+[exp] [B] iteration 8: install_package window closed
+[exp] [B] iteration 8: edit_bashrc window closed
+[exp] [B] iteration 8: add_real_cron window closed
+[exp] [B] iteration 8: ssh_login window closed
+[exp] [B] iteration 8: 12 alert(s), all classified false_positive
+[exp] [B] iteration 9: watching ['cron', 'systemd_user', 'shell_rc', 'ssh_authorized_keys', 'xdg_autostart', 'ld_preload'] (18 detector process(es)), settle=40s
+[exp] [B] iteration 9: install_package window closed
+[exp] [B] iteration 9: edit_bashrc window closed
+[exp] [B] iteration 9: add_real_cron window closed
+[exp] [B] iteration 9: ssh_login window closed
+[exp] [B] iteration 9: 12 alert(s), all classified false_positive
+[exp] done. alerts: results/alerts.jsonl  classifications: results/classifications.jsonl

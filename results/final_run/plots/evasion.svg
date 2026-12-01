@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<style>text{font-family:Arial,sans-serif;fill:#202124} .axis{stroke:#6b7280;stroke-width:1} .grid{stroke:#d1d5db;stroke-width:1} .bar{fill:#2563eb} .note{fill:#6b7280;font-size:12px}</style>
+<text x="500.0" y="28" text-anchor="middle" font-size="18" font-weight="bold">Evasion detection rate</text>
+<line class="grid" x1="80" x2="970" y1="430.0" y2="430.0"/>
+<text x="70" y="434.0" text-anchor="end" font-size="11">0.00</text>
+<line class="grid" x1="80" x2="970" y1="356.0" y2="356.0"/>
+<text x="70" y="360.0" text-anchor="end" font-size="11">0.20</text>
+<line class="grid" x1="80" x2="970" y1="282.0" y2="282.0"/>
+<text x="70" y="286.0" text-anchor="end" font-size="11">0.40</text>
+<line class="grid" x1="80" x2="970" y1="208.0" y2="208.0"/>
+<text x="70" y="212.0" text-anchor="end" font-size="11">0.60</text>
+<line class="grid" x1="80" x2="970" y1="134.0" y2="134.0"/>
+<text x="70" y="138.0" text-anchor="end" font-size="11">0.80</text>
+<line class="grid" x1="80" x2="970" y1="60.0" y2="60.0"/>
+<text x="70" y="64.0" text-anchor="end" font-size="11">1.00</text>
+<line class="axis" x1="80" x2="80" y1="60" y2="430"/>
+<line class="axis" x1="80" x2="970" y1="430" y2="430"/>
+<rect class="bar" x="84.7" y="60.0" width="20.2" height="370.0"/>
+<text x="94.8" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="94.8" y="448.0" text-anchor="end" transform="rotate(-45 94.8 448.0)" font-size="11">auditd / cron / timing</text>
+<rect class="bar" x="114.4" y="430.0" width="20.2" height="0.0"/>
+<text x="124.5" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="124.5" y="448.0" text-anchor="end" transform="rotate(-45 124.5 448.0)" font-size="11">auditd / ld_preload / path</text>
+<rect class="bar" x="144.1" y="60.0" width="20.2" height="370.0"/>
+<text x="154.2" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="154.2" y="448.0" text-anchor="end" transform="rotate(-45 154.2 448.0)" font-size="11">auditd / ld_preload / timing</text>
+<rect class="bar" x="173.7" y="430.0" width="20.2" height="0.0"/>
+<text x="183.8" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="183.8" y="448.0" text-anchor="end" transform="rotate(-45 183.8 448.0)" font-size="11">auditd / shell_rc / path</text>
+<rect class="bar" x="203.4" y="60.0" width="20.2" height="370.0"/>
+<text x="213.5" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="213.5" y="448.0" text-anchor="end" transform="rotate(-45 213.5 448.0)" font-size="11">auditd / shell_rc / timing</text>
+<rect class="bar" x="233.1" y="430.0" width="20.2" height="0.0"/>
+<text x="243.2" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="243.2" y="448.0" text-anchor="end" transform="rotate(-45 243.2 448.0)" font-size="11">auditd / ssh_authorized_keys / path</text>
+<rect class="bar" x="262.7" y="60.0" width="20.2" height="370.0"/>
+<text x="272.8" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="272.8" y="448.0" text-anchor="end" transform="rotate(-45 272.8 448.0)" font-size="11">auditd / ssh_authorized_keys / timing</text>
+<rect class="bar" x="292.4" y="60.0" width="20.2" height="370.0"/>
+<text x="302.5" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="302.5" y="448.0" text-anchor="end" transform="rotate(-45 302.5 448.0)" font-size="11">auditd / systemd_user / timing</text>
+<rect class="bar" x="322.1" y="430.0" width="20.2" height="0.0"/>
+<text x="332.2" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="332.2" y="448.0" text-anchor="end" transform="rotate(-45 332.2 448.0)" font-size="11">auditd / xdg_autostart / path</text>
+<rect class="bar" x="351.7" y="60.0" width="20.2" height="370.0"/>
+<text x="361.8" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="361.8" y="448.0" text-anchor="end" transform="rotate(-45 361.8 448.0)" font-size="11">auditd / xdg_autostart / timing</text>
+<rect class="bar" x="381.4" y="60.0" width="20.2" height="370.0"/>
+<text x="391.5" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="391.5" y="448.0" text-anchor="end" transform="rotate(-45 391.5 448.0)" font-size="11">baseline_diff / cron / timing</text>
+<rect class="bar" x="411.1" y="430.0" width="20.2" height="0.0"/>
+<text x="421.2" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="421.2" y="448.0" text-anchor="end" transform="rotate(-45 421.2 448.0)" font-size="11">baseline_diff / ld_preload / path</text>
+<rect class="bar" x="440.7" y="60.0" width="20.2" height="370.0"/>
+<text x="450.8" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="450.8" y="448.0" text-anchor="end" transform="rotate(-45 450.8 448.0)" font-size="11">baseline_diff / ld_preload / timing</text>
+<rect class="bar" x="470.4" y="430.0" width="20.2" height="0.0"/>
+<text x="480.5" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="480.5" y="448.0" text-anchor="end" transform="rotate(-45 480.5 448.0)" font-size="11">baseline_diff / shell_rc / path</text>
+<rect class="bar" x="500.1" y="60.0" width="20.2" height="370.0"/>
+<text x="510.2" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="510.2" y="448.0" text-anchor="end" transform="rotate(-45 510.2 448.0)" font-size="11">baseline_diff / shell_rc / timing</text>
+<rect class="bar" x="529.7" y="430.0" width="20.2" height="0.0"/>
+<text x="539.8" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="539.8" y="448.0" text-anchor="end" transform="rotate(-45 539.8 448.0)" font-size="11">baseline_diff / ssh_authorized_keys / path</text>
+<rect class="bar" x="559.4" y="60.0" width="20.2" height="370.0"/>
+<text x="569.5" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="569.5" y="448.0" text-anchor="end" transform="rotate(-45 569.5 448.0)" font-size="11">baseline_diff / ssh_authorized_keys / timing</text>
+<rect class="bar" x="589.1" y="60.0" width="20.2" height="370.0"/>
+<text x="599.2" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="599.2" y="448.0" text-anchor="end" transform="rotate(-45 599.2 448.0)" font-size="11">baseline_diff / systemd_user / timing</text>
+<rect class="bar" x="618.7" y="430.0" width="20.2" height="0.0"/>
+<text x="628.8" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="628.8" y="448.0" text-anchor="end" transform="rotate(-45 628.8 448.0)" font-size="11">baseline_diff / xdg_autostart / path</text>
+<rect class="bar" x="648.4" y="60.0" width="20.2" height="370.0"/>
+<text x="658.5" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="658.5" y="448.0" text-anchor="end" transform="rotate(-45 658.5 448.0)" font-size="11">baseline_diff / xdg_autostart / timing</text>
+<rect class="bar" x="678.1" y="60.0" width="20.2" height="370.0"/>
+<text x="688.2" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="688.2" y="448.0" text-anchor="end" transform="rotate(-45 688.2 448.0)" font-size="11">inotify / cron / timing</text>
+<rect class="bar" x="707.7" y="430.0" width="20.2" height="0.0"/>
+<text x="717.8" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="717.8" y="448.0" text-anchor="end" transform="rotate(-45 717.8 448.0)" font-size="11">inotify / ld_preload / path</text>
+<rect class="bar" x="737.4" y="60.0" width="20.2" height="370.0"/>
+<text x="747.5" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="747.5" y="448.0" text-anchor="end" transform="rotate(-45 747.5 448.0)" font-size="11">inotify / ld_preload / timing</text>
+<rect class="bar" x="767.1" y="430.0" width="20.2" height="0.0"/>
+<text x="777.2" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="777.2" y="448.0" text-anchor="end" transform="rotate(-45 777.2 448.0)" font-size="11">inotify / shell_rc / path</text>
+<rect class="bar" x="796.7" y="60.0" width="20.2" height="370.0"/>
+<text x="806.8" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="806.8" y="448.0" text-anchor="end" transform="rotate(-45 806.8 448.0)" font-size="11">inotify / shell_rc / timing</text>
+<rect class="bar" x="826.4" y="430.0" width="20.2" height="0.0"/>
+<text x="836.5" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="836.5" y="448.0" text-anchor="end" transform="rotate(-45 836.5 448.0)" font-size="11">inotify / ssh_authorized_keys / path</text>
+<rect class="bar" x="856.1" y="60.0" width="20.2" height="370.0"/>
+<text x="866.2" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="866.2" y="448.0" text-anchor="end" transform="rotate(-45 866.2 448.0)" font-size="11">inotify / ssh_authorized_keys / timing</text>
+<rect class="bar" x="885.7" y="60.0" width="20.2" height="370.0"/>
+<text x="895.8" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="895.8" y="448.0" text-anchor="end" transform="rotate(-45 895.8 448.0)" font-size="11">inotify / systemd_user / timing</text>
+<rect class="bar" x="915.4" y="430.0" width="20.2" height="0.0"/>
+<text x="925.5" y="424.0" text-anchor="middle" font-size="11">0.00</text>
+<text x="925.5" y="448.0" text-anchor="end" transform="rotate(-45 925.5 448.0)" font-size="11">inotify / xdg_autostart / path</text>
+<rect class="bar" x="945.1" y="60.0" width="20.2" height="370.0"/>
+<text x="955.2" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<text x="955.2" y="448.0" text-anchor="end" transform="rotate(-45 955.2 448.0)" font-size="11">inotify / xdg_autostart / timing</text>
+</svg>
