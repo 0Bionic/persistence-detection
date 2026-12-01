@@ -71,6 +71,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--iterations", type=int, default=10)
     parser.add_argument("--diff-intervals", nargs="+", type=int, default=list(DIFF_INTERVALS), choices=DIFF_INTERVALS)
     parser.add_argument("--results-dir", type=Path, default=RESULTS_DIR)
+    parser.add_argument("--skip-path", action="store_true", help="run only the timing-evasion cells")
     return parser.parse_args(argv)
 
 
@@ -223,7 +224,7 @@ def main(argv: list[str] | None = None) -> int:
 
     # Path evasion doesn't depend on the diff interval, so it's only run once
     # per technique/trial rather than once per interval value.
-    for technique in args.techniques:
+    for technique in ([] if args.skip_path else args.techniques):
         for trial in range(args.iterations):
             run_path_cell(
                 technique=technique, trial=trial, detectors=args.detectors,

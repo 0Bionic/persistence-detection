@@ -168,8 +168,9 @@ p = body(
     f"{L[('inotify', None)]['median']:.0f} ms, auditd after {L[('auditd', None)]['median']:.0f} ms, and baseline "
     "diffing after almost exactly one scan interval (4.4, 29.4 and 59.4 s for 5, 30 and 60 s). None told benign edits "
     "from implants: each raised the same 40 false positives. Placing an implant at a path the detectors were not "
-    "told about defeated all three (0 of 40 trials each). We also report two bugs in our own detectors and one in our "
-    "evasion experiment, and mark the timing-evasion result as not yet validly measured."
+    "told about defeated all three (0 of 40 trials each). An implant removed before the next scan escaped baseline "
+    "diffing for three of the six techniques (0 of 90) while inotify and auditd caught all 180. We also report two "
+    "bugs in our detectors and one in our evasion experiment, found and fixed along the way."
 )
 p = body("__Keywords\u2014Linux persistence, intrusion detection, inotify, auditd, file integrity monitoring, MITRE ATT&CK.__")
 
@@ -226,8 +227,9 @@ body(
     "every alert is then a false positive by construction. "
     "**C (resource cost):** one 60 s window per detector and phase, sampled once per second from /proc, idle and "
     "with an implant planted and removed in a tight loop. "
-    "**D (evasion):** a path test with the evasive variants (10–12 trials per technique) and a timing test that "
-    "plants and removes an implant between two scans."
+    "**D (evasion):** a path test with the evasive variants (10 trials for each of the four techniques that have "
+    "one) and a timing test that plants an implant, holds it for a third of the scan interval (1, 10 or 20 s) and "
+    "removes it (10 trials per technique and interval, 180 per detector)."
 )
 
 # ------------------------------------------------------------------- results
@@ -303,14 +305,29 @@ body(
     "the detectors were told to watch. This is a gap in configuration, not in mechanism: any of the three would "
     "catch these paths if pointed at them."
 )
-figure("evasion.png", "Fig. 4. Detection of canonical versus evasive paths (Experiment D, path).", 3.0)
+figure("evasion.png", "Fig. 4. Detection rate for normal plants, evasive paths and plant-and-remove timing (Experiment D).", 3.35)
+TE = {}
+import json as _json
+for _l in open(stats.RUN / "evasion_results.jsonl"):
+    _r = _json.loads(_l)
+    if _r["evasion_label"] == "timing":
+        _k = (_r["detector"], _r["technique"]); TE.setdefault(_k, [0, 0]); TE[_k][1] += 1; TE[_k][0] += bool(_r["detected"])
 body(
-    "**Timing evasion is not reported.** In this run, the experiment recorded one “detected” flag per "
-    "session (any alert from any detector) and wrote it for every detector. Baseline diff was therefore credited "
-    "with catches made by inotify and auditd, giving a spurious 100% for all three. The runner now attributes "
-    "alerts per detector, but the raw per-detector output was not kept, so the experiment needs rerunning. We expect "
-    "baseline diff to miss implants removed within one scan interval, but we have not measured it."
+    "In the timing test the implant is planted, held for a third of the scan interval and then removed. inotify "
+    "and auditd caught all 180 trials, as they report each write as it happens. Baseline diff caught 90 of 180, "
+    "and the split is by technique (Table III): it caught every trial for cron, shell_rc and ssh_authorized_keys "
+    "and none for systemd_user, xdg_autostart and ld_preload. The latter three create a new file and delete it "
+    "again, so by the next scan the tree is back to its baseline and nothing is left to see. The first three act "
+    "on a file that is still there at the next scan (we did not inspect what remains of the crontab after "
+    "cleanup). Baseline diff compares each file's modification time as well "
+    "as its hash, so a restored but rewritten file still shows as a change. The result did not depend on the scan "
+    "interval. It was also deterministic: our runner plants right after a scan, and the hold time is always shorter "
+    "than the interval, so the first scan always came after removal. With a random plant time a hold of a third "
+    "of the interval would be seen about one time in three."
 )
+rows = [[t] + [f"{TE[(d, t)][0]}/{TE[(d, t)][1]}" for d in stats.DETECTORS] for t in stats.TECHS]
+table(["Technique", "inotify", "auditd", "baseline diff"], rows, [1.7, 0.55, 0.55, 0.8],
+      "TABLE III. Plant-and-remove trials detected (Experiment D, timing).")
 
 # ---------------------------------------------------------------- discussion
 h1("IV. Discussion")
@@ -329,8 +346,10 @@ body(
 )
 body(
     "**H3, every detector misses a technique and evasion lowers all detection rates: partly supported.** With "
-    "correctly configured paths no detector missed any technique, so the first half is refuted. Path evasion "
-    "supports the second half (0 of 40 for all three). The timing half remains unmeasured."
+    "correctly configured paths and a plant that stays in place no detector missed any technique, so the first "
+    "half holds only for a plant-and-remove attacker, and only for baseline diff (90 of 180 trials caught). Path "
+    "evasion lowered all three to 0 of 40, but timing evasion lowered only baseline diff, so the second half "
+    "holds for path evasion and not for timing."
 )
 h2("B. Lessons from getting to 100%")
 body(
@@ -342,9 +361,11 @@ body(
     "still silently miss the way real tools modify files."
 )
 body(
-    "The timing-evasion flaw was a different kind of error: a shared flag across detectors made a polling "
-    "detector look as strong as an event-driven one. Per-detector attribution has to be built into an experiment "
-    "from the start."
+    "A bug in our own experiment taught a second lesson. Our first timing-evasion run recorded one shared "
+    "\u201cdetected\u201d flag for all detectors, which made polling look as strong as event-driven watching "
+    "(a spurious 100%). We found it while analysing, fixed the attribution, and reran the whole experiment; "
+    "the corrected result is a 50% rate for baseline diff. Per-detector attribution has to be built in from "
+    "the start."
 )
 h2("C. Limitations")
 body(
@@ -362,11 +383,12 @@ body(
     "For file-based persistence, detector choice is mainly a trade of speed and context against simplicity. With "
     "the right paths all three caught everything. inotify gave the fastest alerts, auditd gave attribution, and "
     "baseline diffing was slowest but the cheapest and simplest. None could separate an implant from a legitimate "
-    "edit, and all were blind to unwatched paths, so false positives and path coverage matter more than raw "
+    "edit, and all were blind to unwatched paths. Polling also lost implants that were removed between scans, "
+    "which event-driven detectors did not. False positives, path coverage and timing matter more than raw "
     "detection rate."
 )
 body(
-    "Next we will rerun the timing-evasion experiment with per-detector attribution, repeat Experiment C over "
+    "Next we will repeat Experiment C over "
     "several windows and include the kernel-side audit cost, randomize plant time against the scan phase, and "
     "add content-aware rules (for example, flagging only new authorized_keys entries or commands in a crontab) to "
     "cut false positives."

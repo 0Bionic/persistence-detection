@@ -73,21 +73,21 @@ def resources():
 def evasion():
     D = stats.detection()
     E = stats.evasion()
-    fig, ax = plt.subplots(figsize=(3.4, 2.4))
-    w = 0.35
+    fig, ax = plt.subplots(figsize=(4.2, 2.6))
+    w = 0.26
     for i, d in enumerate(stats.DETECTORS):
         base = sum(D[(d, t)][0] for t in stats.TECHS) / sum(D[(d, t)][1] for t in stats.TECHS) * 100
-        ev = E[(d, "path")][0] / E[(d, "path")][1] * 100
-        ax.bar(i - w / 2, base, w, color=C[d])
-        ax.bar(i + w / 2, ev, w, color=C[d], alpha=0.35, hatch="//", edgecolor="white")
-        ax.text(i - w / 2, base + 2, f"{base:.0f}%", ha="center", fontsize=8)
-        ax.text(i + w / 2, ev + 2, f"{ev:.0f}%", ha="center", fontsize=8)
+        path = E[(d, "path")][0] / E[(d, "path")][1] * 100
+        timing = E[(d, "timing")][0] / E[(d, "timing")][1] * 100
+        for dx, v, kw in ((-w, base, {}), (0, path, dict(alpha=0.35, hatch="//", edgecolor="white")),
+                          (w, timing, dict(alpha=0.6, hatch="..", edgecolor="white"))):
+            ax.bar(i + dx, v, w, color=C[d], **kw)
+            ax.text(i + dx, v + 2, f"{v:.0f}%", ha="center", fontsize=7.5)
     ax.set_xticks(range(3))
     ax.set_xticklabels(["inotify", "auditd", "baseline diff"])
     ax.set_ylabel("Detection rate (%)")
-    ax.set_ylim(0, 115)
     ax.set_ylim(0, 128)
-    ax.text(0.02, 0.99, "solid = canonical path, hatched = evasive path", transform=ax.transAxes, fontsize=7, va="top")
+    ax.text(0.02, 0.99, "left: normal plant   middle: evasive path   right: plant-and-remove", transform=ax.transAxes, fontsize=6.5, va="top")
     save(fig, "evasion")
 
 

@@ -51,8 +51,8 @@
 <rect class="bar" x="411.1" y="430.0" width="20.2" height="0.0"/>
 <text x="421.2" y="424.0" text-anchor="middle" font-size="11">0.00</text>
 <text x="421.2" y="448.0" text-anchor="end" transform="rotate(-45 421.2 448.0)" font-size="11">baseline_diff / ld_preload / path</text>
-<rect class="bar" x="440.7" y="60.0" width="20.2" height="370.0"/>
-<text x="450.8" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<rect class="bar" x="440.7" y="430.0" width="20.2" height="0.0"/>
+<text x="450.8" y="424.0" text-anchor="middle" font-size="11">0.00</text>
 <text x="450.8" y="448.0" text-anchor="end" transform="rotate(-45 450.8 448.0)" font-size="11">baseline_diff / ld_preload / timing</text>
 <rect class="bar" x="470.4" y="430.0" width="20.2" height="0.0"/>
 <text x="480.5" y="424.0" text-anchor="middle" font-size="11">0.00</text>
@@ -66,14 +66,14 @@
 <rect class="bar" x="559.4" y="60.0" width="20.2" height="370.0"/>
 <text x="569.5" y="54.0" text-anchor="middle" font-size="11">1.00</text>
 <text x="569.5" y="448.0" text-anchor="end" transform="rotate(-45 569.5 448.0)" font-size="11">baseline_diff / ssh_authorized_keys / timing</text>
-<rect class="bar" x="589.1" y="60.0" width="20.2" height="370.0"/>
-<text x="599.2" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<rect class="bar" x="589.1" y="430.0" width="20.2" height="0.0"/>
+<text x="599.2" y="424.0" text-anchor="middle" font-size="11">0.00</text>
 <text x="599.2" y="448.0" text-anchor="end" transform="rotate(-45 599.2 448.0)" font-size="11">baseline_diff / systemd_user / timing</text>
 <rect class="bar" x="618.7" y="430.0" width="20.2" height="0.0"/>
 <text x="628.8" y="424.0" text-anchor="middle" font-size="11">0.00</text>
 <text x="628.8" y="448.0" text-anchor="end" transform="rotate(-45 628.8 448.0)" font-size="11">baseline_diff / xdg_autostart / path</text>
-<rect class="bar" x="648.4" y="60.0" width="20.2" height="370.0"/>
-<text x="658.5" y="54.0" text-anchor="middle" font-size="11">1.00</text>
+<rect class="bar" x="648.4" y="430.0" width="20.2" height="0.0"/>
+<text x="658.5" y="424.0" text-anchor="middle" font-size="11">0.00</text>
 <text x="658.5" y="448.0" text-anchor="end" transform="rotate(-45 658.5 448.0)" font-size="11">baseline_diff / xdg_autostart / timing</text>
 <rect class="bar" x="678.1" y="60.0" width="20.2" height="370.0"/>
 <text x="688.2" y="54.0" text-anchor="middle" font-size="11">1.00</text>

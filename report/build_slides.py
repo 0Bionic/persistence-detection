@@ -200,27 +200,30 @@ bullets(s, [
 ], 8.3, 1.8, 4.6, 4.5, size=18)
 
 # 9 -------------------------------------------------------- evasion
-s = slide("Evasion: an unwatched path defeats all three",
-          notes="Path evasion: 0 of 40 for each detector. Implants wrote to .profile, authorized_keys2, /etc/xdg/autostart, "
-          "a per-user LD_PRELOAD. This is a configuration gap, not a mechanism limit. Timing evasion: our first run "
-          "recorded one detected flag per session across detectors, so baseline diff was credited with inotify's catches. "
-          "The runner is fixed; we need to rerun and will not quote the old 100%.")
-pic(s, "evasion.png", 0.6, 1.7, w=6.0)
-text(s, "Path evasion", 7.2, 1.7, 5.6, 0.5, size=22, bold=True)
-text(s, "0 of 40 trials caught by each detector.  The paths were never on any watch list.", 7.2, 2.25, 5.5, 1.3, size=18)
-text(s, "Timing evasion: not yet measured", 7.2, 3.9, 5.6, 0.5, size=22, bold=True, color=RED)
-text(s, "Our first run shared one “detected” flag across detectors, so polling looked as good as events. Runner fixed; rerun pending.",
-     7.2, 4.45, 5.5, 2.0, size=18)
+s = slide("Evasion: unwatched paths beat all three; polling also loses to plant-and-remove",
+          notes="Path evasion: 0 of 40 for each detector, a configuration gap not a mechanism limit. Timing evasion: plant, hold for a "
+          "third of the scan interval, remove. inotify and auditd caught 180 of 180. Baseline diff caught 90 of 180: all trials "
+          "for cron, shell_rc and ssh_authorized_keys, none for systemd_user, xdg_autostart and ld_preload. Those three create a "
+          "file and delete it, so nothing is left at the next scan; the others leave a file whose mtime changed, which baseline "
+          "diff compares. Our first timing run had a bug (one shared detected flag), which gave a false 100%; we fixed it and reran. "
+          "Caveat: our runner plants right after a scan, so the miss is deterministic; with a random phase a hold of a third of "
+          "the interval would be seen about one time in three.")
+pic(s, "evasion.png", 0.6, 1.7, w=6.4)
+text(s, "Path evasion", 7.4, 1.7, 5.4, 0.5, size=22, bold=True)
+text(s, "0 of 40 caught by each detector. The paths were never on a watch list.", 7.4, 2.25, 5.3, 1.0, size=18)
+text(s, "Plant-and-remove", 7.4, 3.5, 5.4, 0.5, size=22, bold=True, color=RED)
+text(s, ["inotify, auditd: 180 / 180.", "Baseline diff: 90 / 180. It missed systemd_user, xdg_autostart and ld_preload every time: they create a file and delete it, so nothing is left at the next scan."],
+     7.4, 4.05, 5.3, 2.8, size=17)
 
 # 10 ------------------------------------------------------- hypotheses
 s = slide("Hypotheses: what held up",
           notes="H1 supported. H2 mostly not: coverage tied, false positives identical, userspace cost lowest, though "
           "kernel cost is unmeasured; auditd's real advantage is context (process and user). H3 partly: no detector "
-          "missed a technique at correct paths, but path evasion defeated all.")
+          "missed a technique at correct paths with a plant that stays, but path evasion defeated all, and plant-and-remove beat baseline diff only.")
 rows = [
     ("H1", "inotify fastest, baseline diff slowest", "Supported", GREEN),
     ("H2", "auditd: best coverage, highest cost, most false alerts", "Mostly not supported", RED),
-    ("H3", "Every detector misses something; evasion hurts all", "Partly: path yes, timing unmeasured", ORANGE),
+    ("H3", "Every detector misses something; evasion hurts all", "Partly: path hurts all; timing only baseline diff", ORANGE),
 ]
 for i, (h, claim, verdict, col) in enumerate(rows):
     y = 1.7 + i * 1.5
@@ -250,14 +253,15 @@ text(s, "Expect alerts on ~/.bashrc within tens of milliseconds.", 0.8, 6.2, 11.
 # 12 ------------------------------------------------------- conclusion
 s = slide("Takeaways",
           notes="Wrap up. Detector choice is a trade of speed and context against simplicity; false positives and path "
-          "coverage matter more than raw detection rate. Future work: rerun timing evasion, more resource windows "
+          "coverage matter more than raw detection rate. Future work: more resource windows "
           "including kernel cost, randomised plant phase, content-aware rules. Then Q&A.")
 bullets(s, [
     "With the right paths, all three caught everything.|  They differ in speed (17 ms, 0.5 s, up to a full scan interval) and in context.",
     "None can tell an implant from a legitimate edit.|  False positives are identical, so rules need to look at content.",
     "Unwatched paths beat all three.|  Coverage of where persistence can live matters more than the mechanism.",
-    "Next:|  rerun timing evasion with per-detector attribution; include kernel-side audit cost; randomise plant timing.",
-], 0.8, 1.6, 11.7, 5.2, size=22)
+    "Polling loses short-lived implants.|  Baseline diff missed 3 of 6 techniques when the implant was removed before the next scan; event-driven detectors missed none.",
+    "Next:|  include kernel-side audit cost in resource numbers; randomise plant timing; content-aware rules.",
+], 0.8, 1.5, 11.7, 5.6, size=20)
 
 out = HERE / "Persistence_Detection_Slides.pptx"
 prs.save(out)

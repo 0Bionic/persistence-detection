@@ -25,6 +25,8 @@ def main():
     ap.add_argument("--src", default="results")
     ap.add_argument("--out", required=True)
     ap.add_argument("--since", required=True, help="ISO UTC time, e.g. 2026-11-30T00:00:00Z")
+    ap.add_argument("--timing-rerun", help="evasion_results.jsonl from a timing-only Experiment D rerun; "
+                    "it replaces the timing records of the main file (those predate the per-detector fix)")
     a = ap.parse_args()
     cutoff = int(datetime.datetime.fromisoformat(a.since.replace("Z", "+00:00")).timestamp() * 1e9)
     src, out = Path(a.src), Path(a.out)
@@ -37,11 +39,18 @@ def main():
             for line in f:
                 rec = json.loads(line); n += 1
                 t = ts(rec)
+                if name == "evasion_results.jsonl" and a.timing_rerun and rec.get("evasion_label") == "timing":
+                    continue  # replaced below
                 if t is not None and t >= cutoff:
                     o.write(line); k += 1
                     if name == "alerts.jsonl":
                         kept_alerts.add(rec["alert_id"])
         print(f"{name}: kept {k}/{n}")
+    if a.timing_rerun:
+        with open(a.timing_rerun) as f, open(out / "evasion_results.jsonl", "a") as o:
+            rerun = [l for l in f if json.loads(l)["evasion_label"] == "timing"]
+            o.writelines(rerun)
+        print(f"evasion_results.jsonl: + {len(rerun)} timing records from {a.timing_rerun}")
     n = k = 0
     with open(src / "classifications.jsonl") as f, open(out / "classifications.jsonl", "w") as o:
         for line in f:

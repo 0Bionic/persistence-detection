@@ -11,14 +11,14 @@ D,auditd,xdg_autostart,path,10,0,0.0,ok
 D,auditd,xdg_autostart,timing,30,30,1.0,ok
 D,baseline_diff,cron,timing,30,30,1.0,ok
 D,baseline_diff,ld_preload,path,10,0,0.0,ok
-D,baseline_diff,ld_preload,timing,30,30,1.0,ok
+D,baseline_diff,ld_preload,timing,30,0,0.0,ok
 D,baseline_diff,shell_rc,path,10,0,0.0,ok
 D,baseline_diff,shell_rc,timing,30,30,1.0,ok
 D,baseline_diff,ssh_authorized_keys,path,10,0,0.0,ok
 D,baseline_diff,ssh_authorized_keys,timing,30,30,1.0,ok
-D,baseline_diff,systemd_user,timing,30,30,1.0,ok
+D,baseline_diff,systemd_user,timing,30,0,0.0,ok
 D,baseline_diff,xdg_autostart,path,10,0,0.0,ok
-D,baseline_diff,xdg_autostart,timing,30,30,1.0,ok
+D,baseline_diff,xdg_autostart,timing,30,0,0.0,ok
 D,inotify,cron,timing,30,30,1.0,ok
 D,inotify,ld_preload,path,10,0,0.0,ok
 D,inotify,ld_preload,timing,30,30,1.0,ok
