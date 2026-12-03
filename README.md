@@ -20,6 +20,20 @@ evasion.
 | `results/` | JSONL/CSV output from experiment runs, plus `system_info_<hostname>.txt` from `setup.sh`. |
 | `docs/` | `VM_SETUP.md` — how to build the test VM. |
 | `proposal/` | The submitted project proposal. |
+| `report/` | The written report (`Persistence_Detection_Report.docx`), the slide deck (`Persistence_Detection_Slides.pptx`), their figures, and the scripts that build them from `results/final_run/`. |
+| `presentation/` | Presentation pack: PDF of the deck, word-for-word presenter script, Q&A prep with a numbers cheat sheet, and a live-demo runbook. Start at [`presentation/README.md`](presentation/README.md). |
+
+## Results at a glance
+
+Full run on Ubuntu 24.04.4 (data in `results/final_run/`):
+
+| | inotify | auditd | baseline diff |
+|---|---|---|---|
+| Coverage (Exp. A, 180 plants) | 180/180 | 180/180 | 180/180 |
+| Median latency | 17 ms | 468 ms | ≈ one scan interval (4.4 / 29.4 / 59.4 s) |
+| False positives (Exp. B, 10 iterations) | 40 | 40 | 40 |
+| Path evasion (Exp. D) | 0/40 | 0/40 | 0/40 |
+| Plant-and-remove (Exp. D) | 180/180 | 180/180 | 90/180 |
 
 ## Setup
 

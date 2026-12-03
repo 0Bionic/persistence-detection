@@ -36,6 +36,24 @@ def latency():
     return out
 
 
+def latency_by_technique():
+    """(detector, technique) -> median/max first-alert latency in ms, event-driven detectors only."""
+    plants = {p["run_id"]: p for p in jl("plants.jsonl")}
+    first = {}
+    for a in jl("alerts.jsonl"):
+        p = plants.get(a["run_id"])
+        if not p or a["detector"] == "baseline_diff":
+            continue
+        t = a["observation_time_epoch_ns"] - p["plant_time_epoch_ns"]
+        k = (a["run_id"], a["detector"])
+        if t >= 0 and (k not in first or t < first[k]):
+            first[k] = t
+    by = defaultdict(list)
+    for (rid, d), t in first.items():
+        by[(d, plants[rid]["technique"])].append(t / 1e6)
+    return {k: dict(n=len(v), median=st.median(v), max=max(v)) for k, v in by.items()}
+
+
 def detection():
     plants = {p["run_id"]: p for p in jl("plants.jsonl")}
     hit = set((a["run_id"], a["detector"]) for a in jl("alerts.jsonl") if a["run_id"] in plants)
@@ -89,7 +107,7 @@ def evasion():
 
 
 if __name__ == "__main__":
-    for f in (latency, detection, alert_volume, false_positives, resources, evasion):
+    for f in (latency, latency_by_technique, detection, alert_volume, false_positives, resources, evasion):
         print(f.__name__)
         for k, v in sorted(f().items(), key=str):
             print("  ", k, v)
